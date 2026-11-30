@@ -4,41 +4,56 @@ theme: aws-whatsnew
 paginate: true
 ---
 
-# AWS Quickが業界特化プラグイン・エージェント・スキルをプレビュー提供
+# AWS Quickが業界向け専用プラグイン・エージェントをプレビュー提供
 
 AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)
 
-**What's New** | 2026-11-29T17:44:00
+**What's New** | 2026-11-29T08:00:00
 
 ---
 
 ## 概要
 
-- AWS Quick now offers a growing catalog of industry-specific plugins, agents, skills, and connectors in preview across life sciences, telecommunications, oil & gas, power & utilities, financial services, automotive, and legal. Connected industry plu...
+- AWS Quickは、複数業界向けの専用プラグイン、エージェント、スキル、コネクタをプレビューで提供開始しました。
+- 本機能は、業界固有のツールとデータをAIワークスペースで活用したいお客様に適しています。
 
 ---
 
 ## 前提・背景
 
+### これまでの課題
+
+背景: 金融・法律・ライフサイエンスなどの専門業界では、業界固有のシステムやワークフローに対応するコネクタ・エージェント・スキルを自前で構築する必要があり、AI活用の障壁となっていた。本カタログにより、従業員はコネクタやエージェント構築の専門知識なしに業界向け機能を導入できる。
+
+---
+
 ### 関連する最近の動向
 
-- **AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)**
-  [詳細](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-preview/)
+- **AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview) - AWS**
+  [詳細](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview)
 
-- **AWS Quick now supports plugins to bundle agents, skills, connectors and flows**
-  [詳細](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-plugins-bundle-agents-skill...
+- **A...
 
 ---
 
 ## 変更内容・新機能
 
-AWS Quick launched a preview catalog of industry-specific plugins, agents, skills, and connectors on November 29, 2026. Covered verticals: life sciences, telecommunications, oil & gas, power & utilities, financial services, automotive, and legal. Partner integrations: Financial Services - FactSet, Duco, Morning Star; Life Sciences - Benchling, BioTuring, Causaly, Fovus, Genomics LTD Mystra, GenomOncology BioMCP, Quilt, Rhino Federated Computing, Seqera, Wiley ARI Knowledge Feeds; Legal - Clio, D
+利用可能リージョン（プレビュー、全顧客）: Asia Pacific (Mumbai), Canada (Central), Europe (Paris), South America (São Paulo), Asia Pacific (Sydney), US West (Oregon), Europe (Ireland), US East (N. Virginia), Asia Pacific (Tokyo), Asia Pacific (Singapore), Europe (Frankfurt), Europe (London)
+
+---
+
+## 効果・メリット
+
+- - 業界固有ツールとデータをAIワークスペースに統合
+- - コネクタ・エージェントを自前構築する必要がない
+- - プラグインは自社システムに合わせて設定可能
+- - エージェントがセンサー監視や契約草案などの専門作業を実行
 
 ---
 
 ## ユースケース
 
-AWS Quick launched a preview catalog of industry-specific plugins, agents, skills, and connectors on November 29, 2026. Covered verticals: life sciences, telecommunications, oil & gas, power & utilities, financial services, automotive, and legal. Partner integrations: Financial Services - FactSet, D
+業界向けプラグインは、業界プロバイダーの専門ツール・データ・機能を、既存システムと並行してAIワークスペースに取り込めます。プラグインには特定ユースケース向けのエージェント、スキル、コネクタが含まれ、顧客自身のシステムやプロセスに合わせて設定できます。
 
 ---
 
@@ -51,11 +66,9 @@ AWS Quick launched a preview catalog of industry-specific plugins, agents, skill
 
 ## 参考URL
 
-- [元記事を開く](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-preview/)
+- [元記事を開く](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview/)
 
 ### 関連情報
 
-- [AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview)](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-preview/)
-- [AWS Quick now supports plugins to bundle agents, skills, connectors and flows](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-plugins-bundle-agents-skills-connectors-flows)
-- [AWS Quick Skills Guide: Agent Skills Spec (Nov 2026)](https://explainx.ai/blog/aws-quick-skills-agents-catalog-build-guide-2026)
-- [AWS Quick now supports plugins to bundle agents, skills, connectors and flows](https://aws-news.com/article/2026-11-21-aws-quick-now-supports-plugins-to-bundle-agents-skills-connectors-and-flows)
+- [AWS Quick now includes specialized plugins, agents, skills, and connectors for industry verticals (Preview) - AWS](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-for-industry-verticals-preview)
+- [AWS Quick: One AI workspace for work, starting on your PC](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
