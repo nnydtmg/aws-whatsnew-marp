@@ -2,6 +2,182 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-11-30-AWS-Backup-now-protects-on-premises-and-self-manag",
+        "title": "AWS Backupがオンプレミスと自己管理型ワークロードの保護を開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Backup-now-protects-on-premises-and-self-manag",
+        "summary": "AWS Backupがオンプレミスと自己管理型ワークロードの保護を開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Backup-now-protects-on-premises-and-self-manag/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Certificate-Manager-announces-Essentials-and-P",
+        "title": "AWS Certificate ManagerがEssentialsとProプランの一般提供を発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Certificate-Manager-announces-Essentials-and-P",
+        "summary": "AWS Certificate ManagerがEssentialsとProプランの一般提供を発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Certificate-Manager-announces-Essentials-and-P/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick",
+        "title": "AWS Glue Data CatalogがSnowflakeとDatabricksとの統合を追加",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick",
+        "summary": "AWS Glue Data CatalogがSnowflakeとDatabricksとの統合を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Systems-Manager-Cloud-Extensions-is-now-genera",
+        "title": "AWS Systems Manager Cloud Extensionsが一般提供開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Systems-Manager-Cloud-Extensions-is-now-genera",
+        "summary": "AWS Systems Manager Cloud Extensionsが一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Systems-Manager-Cloud-Extensions-is-now-genera/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-announces-Payments-Manager",
+        "title": "AWS Payments Manager が Microsoft Teams アプリとして利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-announces-Payments-Manager",
+        "summary": "AWS Payments Manager が Microsoft Teams アプリとして利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-announces-Payments-Manager/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-announces-gated-preview-of-Amazon-EC2-at-the-e",
+        "title": "Amazon EC2 at the edge がゲート付きプレビューで利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-announces-gated-preview-of-Amazon-EC2-at-the-e",
+        "summary": "Amazon EC2 at the edge がゲート付きプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-announces-gated-preview-of-Amazon-EC2-at-the-e/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-announces-the-Multicloud-Placement-Advisor",
+        "title": "AWSがMulticloud Placement Advisorを発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-announces-the-Multicloud-Placement-Advisor",
+        "summary": "AWSがMulticloud Placement Advisorを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-announces-the-Multicloud-Placement-Advisor/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-announces-the-public-preview-of-AWS-IAM-Creden",
+        "title": "AWS IAM Credential Broker がパブリックプレビューで利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-announces-the-public-preview-of-AWS-IAM-Creden",
+        "summary": "AWS IAM Credential Broker がパブリックプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-announces-the-public-preview-of-AWS-IAM-Creden/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-introduces-Forward-Deployed-Engineering-Compet",
+        "title": "AWSがサービスパートナー向けForward Deployed Engineeringコンピテンシーを発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-introduces-Forward-Deployed-Engineering-Compet",
+        "summary": "AWSがサービスパートナー向けForward Deployed Engineeringコンピテンシーを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-introduces-Forward-Deployed-Engineering-Compet/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-CloudWatch-now-supports-profiles-preview",
+        "title": "Amazon CloudWatch がプロファイル機能のプレビュー提供を開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-CloudWatch-now-supports-profiles-preview",
+        "summary": "Amazon CloudWatch がプロファイル機能のプレビュー提供を開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-CloudWatch-now-supports-profiles-preview/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-S3-Files-now-supports-mounting-from-agents",
+        "title": "Amazon S3 FilesがVPC外のエージェントからのマウントに対応",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-S3-Files-now-supports-mounting-from-agents",
+        "summary": "Amazon S3 FilesがVPC外のエージェントからのマウントに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-S3-Files-now-supports-mounting-from-agents/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-S3-Metadata-removes-the-monthly-fee-for-liv",
+        "title": "Amazon S3 Metadataがライブインベントリテーブルの月額料金を撤廃",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-S3-Metadata-removes-the-monthly-fee-for-liv",
+        "summary": "Amazon S3 Metadataがライブインベントリテーブルの月額料金を撤廃",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-S3-Metadata-removes-the-monthly-fee-for-liv/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-S3-Storage-Lens-now-supports-metrics-for-S3",
+        "title": "Amazon S3 Storage Lens が S3 Tables のメトリクスをサポート",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-S3-Storage-Lens-now-supports-metrics-for-S3",
+        "summary": "Amazon S3 Storage Lens が S3 Tables のメトリクスをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-S3-Storage-Lens-now-supports-metrics-for-S3/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-S3-now-supports-setting-S3-Intelligent-Tier",
+        "title": "Amazon S3がIntelligent-Tieringをデフォルトストレージクラスに設定可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-S3-now-supports-setting-S3-Intelligent-Tier",
+        "summary": "Amazon S3がIntelligent Tieringをデフォルトストレージクラスに設定可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-S3-now-supports-setting-S3-Intelligent-Tier/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-Virtual-Private-Cloud-Amazon-VPC-SSE-connec",
+        "title": "Amazon VPC SSE connectが一般提供開始、安全なネットワークアクセスを簡素化",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-Virtual-Private-Cloud-Amazon-VPC-SSE-connec",
+        "summary": "Amazon VPC SSE connectが一般提供開始、安全なネットワークアクセスを簡素化",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Virtual-Private-Cloud-Amazon-VPC-SSE-connec/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Observations-in-Amazon-CloudWatch-for-proactive-in",
+        "title": "Amazon CloudWatch Observations がプレビューで利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Observations-in-Amazon-CloudWatch-for-proactive-in",
+        "summary": "Amazon CloudWatch Observations がプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Observations-in-Amazon-CloudWatch-for-proactive-in/thumbnail.png"
+      },
+      {
         "id": "2026-11-28-Amazon-OpenSearch-Service-optimised-engine-now-pub",
         "title": "Amazon OpenSearch Serviceの最適化エンジンがAmazon S3 Tablesへのデータ公開に対応",
         "date": "2026-11-28",
@@ -10078,8 +10254,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-11-29T23:27:54.459Z",
-    "totalCount": 916
+    "updatedAt": "2026-11-30T04:58:05.476Z",
+    "totalCount": 932
   },
   "metadata:months": [
     "2026/11",
@@ -10097,6 +10273,182 @@
     "year": 2026,
     "month": 11,
     "articles": [
+      {
+        "id": "2026-11-30-AWS-Backup-now-protects-on-premises-and-self-manag",
+        "title": "AWS Backupがオンプレミスと自己管理型ワークロードの保護を開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Backup-now-protects-on-premises-and-self-manag",
+        "summary": "AWS Backupがオンプレミスと自己管理型ワークロードの保護を開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Backup-now-protects-on-premises-and-self-manag/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Certificate-Manager-announces-Essentials-and-P",
+        "title": "AWS Certificate ManagerがEssentialsとProプランの一般提供を発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Certificate-Manager-announces-Essentials-and-P",
+        "summary": "AWS Certificate ManagerがEssentialsとProプランの一般提供を発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Certificate-Manager-announces-Essentials-and-P/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick",
+        "title": "AWS Glue Data CatalogがSnowflakeとDatabricksとの統合を追加",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick",
+        "summary": "AWS Glue Data CatalogがSnowflakeとDatabricksとの統合を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Systems-Manager-Cloud-Extensions-is-now-genera",
+        "title": "AWS Systems Manager Cloud Extensionsが一般提供開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Systems-Manager-Cloud-Extensions-is-now-genera",
+        "summary": "AWS Systems Manager Cloud Extensionsが一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Systems-Manager-Cloud-Extensions-is-now-genera/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-announces-Payments-Manager",
+        "title": "AWS Payments Manager が Microsoft Teams アプリとして利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-announces-Payments-Manager",
+        "summary": "AWS Payments Manager が Microsoft Teams アプリとして利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-announces-Payments-Manager/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-announces-gated-preview-of-Amazon-EC2-at-the-e",
+        "title": "Amazon EC2 at the edge がゲート付きプレビューで利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-announces-gated-preview-of-Amazon-EC2-at-the-e",
+        "summary": "Amazon EC2 at the edge がゲート付きプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-announces-gated-preview-of-Amazon-EC2-at-the-e/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-announces-the-Multicloud-Placement-Advisor",
+        "title": "AWSがMulticloud Placement Advisorを発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-announces-the-Multicloud-Placement-Advisor",
+        "summary": "AWSがMulticloud Placement Advisorを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-announces-the-Multicloud-Placement-Advisor/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-announces-the-public-preview-of-AWS-IAM-Creden",
+        "title": "AWS IAM Credential Broker がパブリックプレビューで利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-announces-the-public-preview-of-AWS-IAM-Creden",
+        "summary": "AWS IAM Credential Broker がパブリックプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-announces-the-public-preview-of-AWS-IAM-Creden/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-introduces-Forward-Deployed-Engineering-Compet",
+        "title": "AWSがサービスパートナー向けForward Deployed Engineeringコンピテンシーを発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-introduces-Forward-Deployed-Engineering-Compet",
+        "summary": "AWSがサービスパートナー向けForward Deployed Engineeringコンピテンシーを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-introduces-Forward-Deployed-Engineering-Compet/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-CloudWatch-now-supports-profiles-preview",
+        "title": "Amazon CloudWatch がプロファイル機能のプレビュー提供を開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-CloudWatch-now-supports-profiles-preview",
+        "summary": "Amazon CloudWatch がプロファイル機能のプレビュー提供を開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-CloudWatch-now-supports-profiles-preview/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-S3-Files-now-supports-mounting-from-agents",
+        "title": "Amazon S3 FilesがVPC外のエージェントからのマウントに対応",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-S3-Files-now-supports-mounting-from-agents",
+        "summary": "Amazon S3 FilesがVPC外のエージェントからのマウントに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-S3-Files-now-supports-mounting-from-agents/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-S3-Metadata-removes-the-monthly-fee-for-liv",
+        "title": "Amazon S3 Metadataがライブインベントリテーブルの月額料金を撤廃",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-S3-Metadata-removes-the-monthly-fee-for-liv",
+        "summary": "Amazon S3 Metadataがライブインベントリテーブルの月額料金を撤廃",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-S3-Metadata-removes-the-monthly-fee-for-liv/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-S3-Storage-Lens-now-supports-metrics-for-S3",
+        "title": "Amazon S3 Storage Lens が S3 Tables のメトリクスをサポート",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-S3-Storage-Lens-now-supports-metrics-for-S3",
+        "summary": "Amazon S3 Storage Lens が S3 Tables のメトリクスをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-S3-Storage-Lens-now-supports-metrics-for-S3/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-S3-now-supports-setting-S3-Intelligent-Tier",
+        "title": "Amazon S3がIntelligent-Tieringをデフォルトストレージクラスに設定可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-S3-now-supports-setting-S3-Intelligent-Tier",
+        "summary": "Amazon S3がIntelligent Tieringをデフォルトストレージクラスに設定可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-S3-now-supports-setting-S3-Intelligent-Tier/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-Virtual-Private-Cloud-Amazon-VPC-SSE-connec",
+        "title": "Amazon VPC SSE connectが一般提供開始、安全なネットワークアクセスを簡素化",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-Virtual-Private-Cloud-Amazon-VPC-SSE-connec",
+        "summary": "Amazon VPC SSE connectが一般提供開始、安全なネットワークアクセスを簡素化",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Virtual-Private-Cloud-Amazon-VPC-SSE-connec/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Observations-in-Amazon-CloudWatch-for-proactive-in",
+        "title": "Amazon CloudWatch Observations がプレビューで利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Observations-in-Amazon-CloudWatch-for-proactive-in",
+        "summary": "Amazon CloudWatch Observations がプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Observations-in-Amazon-CloudWatch-for-proactive-in/thumbnail.png"
+      },
       {
         "id": "2026-11-28-Amazon-OpenSearch-Service-optimised-engine-now-pub",
         "title": "Amazon OpenSearch Serviceの最適化エンジンがAmazon S3 Tablesへのデータ公開に対応",
@@ -12331,7 +12683,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/02/Amazon-RDS-for-Oracle-no-longer-requires-automatic/thumbnail.png"
       }
     ],
-    "totalPages": 21
+    "totalPages": 22
   },
   "metadata:2026/10": {
     "year": 2026,
