@@ -24,6 +24,17 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Certificate-Manager-announces-Essentials-and-P/thumbnail.png"
       },
       {
+        "id": "2026-11-30-AWS-CloudFormation-and-CDK-expand-AWS-managed-proa",
+        "title": "CloudFormationとCDKがデータ保護・事業継続向けプロアクティブコントロールを拡充",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-CloudFormation-and-CDK-expand-AWS-managed-proa",
+        "summary": "CloudFormationとCDKがデータ保護・事業継続向けプロアクティブコントロールを拡充",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-CloudFormation-and-CDK-expand-AWS-managed-proa/thumbnail.png"
+      },
+      {
         "id": "2026-11-30-AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick",
         "title": "AWS Glue Data CatalogがSnowflakeとDatabricksとの統合を追加",
         "date": "2026-11-30",
@@ -33,6 +44,50 @@
         "path": "2026/11/30/AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick",
         "summary": "AWS Glue Data CatalogがSnowflakeとDatabricksとの統合を追加",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Quick-for-legal-teams-Preview",
+        "title": "AWS Quick が法務チーム向け機能をプレビュー提供開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Quick-for-legal-teams-Preview",
+        "summary": "AWS Quick が法務チーム向け機能をプレビュー提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Quick-for-legal-teams-Preview/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Quick-now-catches-what-changes-in-your-work-an",
+        "title": "AWS Quickが作業の重要変更を自動把握しフォローアップする機能を発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Quick-now-catches-what-changes-in-your-work-an",
+        "summary": "AWS Quickが作業の重要変更を自動把握しフォローアップする機能を発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Quick-now-catches-what-changes-in-your-work-an/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Quick-now-includes-Quick-Docs-Preview",
+        "title": "AWS Quick で Quick Docs がプレビュー利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Quick-now-includes-Quick-Docs-Preview",
+        "summary": "AWS Quick で Quick Docs がプレビュー利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Quick-now-includes-Quick-Docs-Preview/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Quick-now-includes-specialized-plugins-agents",
+        "title": "AWS Quickが業界向け専用プラグイン・エージェントをプレビュー提供",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Quick-now-includes-specialized-plugins-agents",
+        "summary": "AWS Quickが業界向け専用プラグイン・エージェントをプレビュー提供",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Quick-now-includes-specialized-plugins-agents/thumbnail.png"
       },
       {
         "id": "2026-11-30-AWS-Systems-Manager-Cloud-Extensions-is-now-genera",
@@ -101,6 +156,50 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-introduces-Forward-Deployed-Engineering-Compet/thumbnail.png"
       },
       {
+        "id": "2026-11-30-AWS-publishes-an-open-source-Terraform-provider-fo",
+        "title": "Amazon Connect Customer の Agentic CX Designer 向け Terraform プロバイダーを公開",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-publishes-an-open-source-Terraform-provider-fo",
+        "summary": "Amazon Connect Customer の Agentic CX Designer 向け Terraform プロバイダーを公開",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-publishes-an-open-source-Terraform-provider-fo/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AgentCore-payments-introduces-agentic-commerce-cap",
+        "title": "AgentCore paymentsがエージェント型Eコマースを導入、Stripe・PayPal・Amazon Payと連携",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AgentCore-payments-introduces-agentic-commerce-cap",
+        "summary": "AgentCore paymentsがエージェント型Eコマースを導入、Stripe・PayPal・Amazon Payと連携",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AgentCore-payments-introduces-agentic-commerce-cap/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-Bedrock-AgentCore-Runtime-adds-x86-support",
+        "title": "Amazon Bedrock AgentCore Runtime が x86 をサポート",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-Bedrock-AgentCore-Runtime-adds-x86-support",
+        "summary": "Amazon Bedrock AgentCore Runtime が x86 をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Bedrock-AgentCore-Runtime-adds-x86-support/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-Bedrock-Guardrails-announces-stateful-guard",
+        "title": "Amazon Bedrock Guardrailsがステートフルガードレールのゲートプレビューを発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-Bedrock-Guardrails-announces-stateful-guard",
+        "summary": "Amazon Bedrock Guardrailsがステートフルガードレールのゲートプレビューを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Bedrock-Guardrails-announces-stateful-guard/thumbnail.png"
+      },
+      {
         "id": "2026-11-30-Amazon-CloudWatch-now-supports-profiles-preview",
         "title": "Amazon CloudWatch がプロファイル機能のプレビュー提供を開始",
         "date": "2026-11-30",
@@ -110,6 +209,17 @@
         "path": "2026/11/30/Amazon-CloudWatch-now-supports-profiles-preview",
         "summary": "Amazon CloudWatch がプロファイル機能のプレビュー提供を開始",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-CloudWatch-now-supports-profiles-preview/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-Connect-Customer-agent-workspace-now-suppor",
+        "title": "Amazon Connectのエージェントワークスペースでリアルタイムデータ統合が利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-Connect-Customer-agent-workspace-now-suppor",
+        "summary": "Amazon Connectのエージェントワークスペースでリアルタイムデータ統合が利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Connect-Customer-agent-workspace-now-suppor/thumbnail.png"
       },
       {
         "id": "2026-11-30-Amazon-S3-Files-now-supports-mounting-from-agents",
@@ -167,6 +277,28 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Virtual-Private-Cloud-Amazon-VPC-SSE-connec/thumbnail.png"
       },
       {
+        "id": "2026-11-30-Chatting-with-your-data-in-Amazon-Connect-Customer",
+        "title": "Amazon Connect Customer でデータとのチャット機能が一般提供開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Chatting-with-your-data-in-Amazon-Connect-Customer",
+        "summary": "Amazon Connect Customer でデータとのチャット機能が一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Chatting-with-your-data-in-Amazon-Connect-Customer/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-New-features-for-AWS-Quick-include-Kiro-integratio",
+        "title": "AWS QuickがKiro統合と共有ライセンスに対応",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/New-features-for-AWS-Quick-include-Kiro-integratio",
+        "summary": "AWS QuickがKiro統合と共有ライセンスに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/New-features-for-AWS-Quick-include-Kiro-integratio/thumbnail.png"
+      },
+      {
         "id": "2026-11-30-Observations-in-Amazon-CloudWatch-for-proactive-in",
         "title": "Amazon CloudWatch Observations がプレビューで利用可能に",
         "date": "2026-11-30",
@@ -176,6 +308,17 @@
         "path": "2026/11/30/Observations-in-Amazon-CloudWatch-for-proactive-in",
         "summary": "Amazon CloudWatch Observations がプレビューで利用可能に",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Observations-in-Amazon-CloudWatch-for-proactive-in/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Simplified-external-tool-integration-for-AgentCore",
+        "title": "AgentCore harnessの外部ツール統合がプレビューで利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Simplified-external-tool-integration-for-AgentCore",
+        "summary": "AgentCore harnessの外部ツール統合がプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Simplified-external-tool-integration-for-AgentCore/thumbnail.png"
       },
       {
         "id": "2026-11-28-Amazon-OpenSearch-Service-optimised-engine-now-pub",
@@ -10254,8 +10397,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-11-30T04:58:05.476Z",
-    "totalCount": 932
+    "updatedAt": "2026-11-30T16:30:59.229Z",
+    "totalCount": 945
   },
   "metadata:months": [
     "2026/11",
@@ -10296,6 +10439,17 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Certificate-Manager-announces-Essentials-and-P/thumbnail.png"
       },
       {
+        "id": "2026-11-30-AWS-CloudFormation-and-CDK-expand-AWS-managed-proa",
+        "title": "CloudFormationとCDKがデータ保護・事業継続向けプロアクティブコントロールを拡充",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-CloudFormation-and-CDK-expand-AWS-managed-proa",
+        "summary": "CloudFormationとCDKがデータ保護・事業継続向けプロアクティブコントロールを拡充",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-CloudFormation-and-CDK-expand-AWS-managed-proa/thumbnail.png"
+      },
+      {
         "id": "2026-11-30-AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick",
         "title": "AWS Glue Data CatalogがSnowflakeとDatabricksとの統合を追加",
         "date": "2026-11-30",
@@ -10305,6 +10459,50 @@
         "path": "2026/11/30/AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick",
         "summary": "AWS Glue Data CatalogがSnowflakeとDatabricksとの統合を追加",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Glue-Data-Catalog-adds-Snowflake-and-Databrick/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Quick-for-legal-teams-Preview",
+        "title": "AWS Quick が法務チーム向け機能をプレビュー提供開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Quick-for-legal-teams-Preview",
+        "summary": "AWS Quick が法務チーム向け機能をプレビュー提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Quick-for-legal-teams-Preview/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Quick-now-catches-what-changes-in-your-work-an",
+        "title": "AWS Quickが作業の重要変更を自動把握しフォローアップする機能を発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Quick-now-catches-what-changes-in-your-work-an",
+        "summary": "AWS Quickが作業の重要変更を自動把握しフォローアップする機能を発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Quick-now-catches-what-changes-in-your-work-an/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Quick-now-includes-Quick-Docs-Preview",
+        "title": "AWS Quick で Quick Docs がプレビュー利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Quick-now-includes-Quick-Docs-Preview",
+        "summary": "AWS Quick で Quick Docs がプレビュー利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Quick-now-includes-Quick-Docs-Preview/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AWS-Quick-now-includes-specialized-plugins-agents",
+        "title": "AWS Quickが業界向け専用プラグイン・エージェントをプレビュー提供",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-Quick-now-includes-specialized-plugins-agents",
+        "summary": "AWS Quickが業界向け専用プラグイン・エージェントをプレビュー提供",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-Quick-now-includes-specialized-plugins-agents/thumbnail.png"
       },
       {
         "id": "2026-11-30-AWS-Systems-Manager-Cloud-Extensions-is-now-genera",
@@ -10373,6 +10571,50 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-introduces-Forward-Deployed-Engineering-Compet/thumbnail.png"
       },
       {
+        "id": "2026-11-30-AWS-publishes-an-open-source-Terraform-provider-fo",
+        "title": "Amazon Connect Customer の Agentic CX Designer 向け Terraform プロバイダーを公開",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AWS-publishes-an-open-source-Terraform-provider-fo",
+        "summary": "Amazon Connect Customer の Agentic CX Designer 向け Terraform プロバイダーを公開",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AWS-publishes-an-open-source-Terraform-provider-fo/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-AgentCore-payments-introduces-agentic-commerce-cap",
+        "title": "AgentCore paymentsがエージェント型Eコマースを導入、Stripe・PayPal・Amazon Payと連携",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/AgentCore-payments-introduces-agentic-commerce-cap",
+        "summary": "AgentCore paymentsがエージェント型Eコマースを導入、Stripe・PayPal・Amazon Payと連携",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/AgentCore-payments-introduces-agentic-commerce-cap/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-Bedrock-AgentCore-Runtime-adds-x86-support",
+        "title": "Amazon Bedrock AgentCore Runtime が x86 をサポート",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-Bedrock-AgentCore-Runtime-adds-x86-support",
+        "summary": "Amazon Bedrock AgentCore Runtime が x86 をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Bedrock-AgentCore-Runtime-adds-x86-support/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-Bedrock-Guardrails-announces-stateful-guard",
+        "title": "Amazon Bedrock Guardrailsがステートフルガードレールのゲートプレビューを発表",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-Bedrock-Guardrails-announces-stateful-guard",
+        "summary": "Amazon Bedrock Guardrailsがステートフルガードレールのゲートプレビューを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Bedrock-Guardrails-announces-stateful-guard/thumbnail.png"
+      },
+      {
         "id": "2026-11-30-Amazon-CloudWatch-now-supports-profiles-preview",
         "title": "Amazon CloudWatch がプロファイル機能のプレビュー提供を開始",
         "date": "2026-11-30",
@@ -10382,6 +10624,17 @@
         "path": "2026/11/30/Amazon-CloudWatch-now-supports-profiles-preview",
         "summary": "Amazon CloudWatch がプロファイル機能のプレビュー提供を開始",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-CloudWatch-now-supports-profiles-preview/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Amazon-Connect-Customer-agent-workspace-now-suppor",
+        "title": "Amazon Connectのエージェントワークスペースでリアルタイムデータ統合が利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Amazon-Connect-Customer-agent-workspace-now-suppor",
+        "summary": "Amazon Connectのエージェントワークスペースでリアルタイムデータ統合が利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Connect-Customer-agent-workspace-now-suppor/thumbnail.png"
       },
       {
         "id": "2026-11-30-Amazon-S3-Files-now-supports-mounting-from-agents",
@@ -10439,6 +10692,28 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Amazon-Virtual-Private-Cloud-Amazon-VPC-SSE-connec/thumbnail.png"
       },
       {
+        "id": "2026-11-30-Chatting-with-your-data-in-Amazon-Connect-Customer",
+        "title": "Amazon Connect Customer でデータとのチャット機能が一般提供開始",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Chatting-with-your-data-in-Amazon-Connect-Customer",
+        "summary": "Amazon Connect Customer でデータとのチャット機能が一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Chatting-with-your-data-in-Amazon-Connect-Customer/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-New-features-for-AWS-Quick-include-Kiro-integratio",
+        "title": "AWS QuickがKiro統合と共有ライセンスに対応",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/New-features-for-AWS-Quick-include-Kiro-integratio",
+        "summary": "AWS QuickがKiro統合と共有ライセンスに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/New-features-for-AWS-Quick-include-Kiro-integratio/thumbnail.png"
+      },
+      {
         "id": "2026-11-30-Observations-in-Amazon-CloudWatch-for-proactive-in",
         "title": "Amazon CloudWatch Observations がプレビューで利用可能に",
         "date": "2026-11-30",
@@ -10448,6 +10723,17 @@
         "path": "2026/11/30/Observations-in-Amazon-CloudWatch-for-proactive-in",
         "summary": "Amazon CloudWatch Observations がプレビューで利用可能に",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Observations-in-Amazon-CloudWatch-for-proactive-in/thumbnail.png"
+      },
+      {
+        "id": "2026-11-30-Simplified-external-tool-integration-for-AgentCore",
+        "title": "AgentCore harnessの外部ツール統合がプレビューで利用可能に",
+        "date": "2026-11-30",
+        "year": 2026,
+        "month": 11,
+        "day": 30,
+        "path": "2026/11/30/Simplified-external-tool-integration-for-AgentCore",
+        "summary": "AgentCore harnessの外部ツール統合がプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/30/Simplified-external-tool-integration-for-AgentCore/thumbnail.png"
       },
       {
         "id": "2026-11-28-Amazon-OpenSearch-Service-optimised-engine-now-pub",
@@ -12683,7 +12969,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/11/02/Amazon-RDS-for-Oracle-no-longer-requires-automatic/thumbnail.png"
       }
     ],
-    "totalPages": 22
+    "totalPages": 24
   },
   "metadata:2026/10": {
     "year": 2026,
