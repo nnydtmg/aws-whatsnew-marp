@@ -2,6 +2,39 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-01-AWS-builds-new-paths-from-idea-to-app-for-develope",
+        "title": "AWS Amplifyが1分未満でアプリ公開、Kiro Crew for Teamsも発表",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-builds-new-paths-from-idea-to-app-for-develope",
+        "summary": "AWS Amplifyが1分未満でアプリ公開、Kiro Crew for Teamsも発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-builds-new-paths-from-idea-to-app-for-develope/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-EBS-now-supports-multi-Availability-Zone-vo",
+        "title": "Amazon EBSがマルチアベイラビリティーゾーンボリュームをサポート",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-EBS-now-supports-multi-Availability-Zone-vo",
+        "summary": "Amazon EBSがマルチアベイラビリティーゾーンボリュームをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-EBS-now-supports-multi-Availability-Zone-vo/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Reintroducing-AWS-Amplify-for-web-apps-that-go-liv",
+        "title": "AWS Amplifyが再登場、1分未満でWebアプリを公開可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv",
+        "summary": "AWS Amplifyが再登場、1分未満でWebアプリを公開可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
+      },
+      {
         "id": "2026-11-30-AWS-Backup-now-protects-on-premises-and-self-manag",
         "title": "AWS Backupがオンプレミスと自己管理型ワークロードの保護を開始",
         "date": "2026-11-30",
@@ -10397,10 +10430,11 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-11-30T16:30:59.229Z",
-    "totalCount": 945
+    "updatedAt": "2026-12-01T07:25:10.164Z",
+    "totalCount": 948
   },
   "metadata:months": [
+    "2026/12",
     "2026/11",
     "2026/10",
     "2026/09",
@@ -10412,6 +10446,46 @@
     "2026/03",
     "2026/02"
   ],
+  "metadata:2026/12": {
+    "year": 2026,
+    "month": 12,
+    "articles": [
+      {
+        "id": "2026-12-01-AWS-builds-new-paths-from-idea-to-app-for-develope",
+        "title": "AWS Amplifyが1分未満でアプリ公開、Kiro Crew for Teamsも発表",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-builds-new-paths-from-idea-to-app-for-develope",
+        "summary": "AWS Amplifyが1分未満でアプリ公開、Kiro Crew for Teamsも発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-builds-new-paths-from-idea-to-app-for-develope/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-EBS-now-supports-multi-Availability-Zone-vo",
+        "title": "Amazon EBSがマルチアベイラビリティーゾーンボリュームをサポート",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-EBS-now-supports-multi-Availability-Zone-vo",
+        "summary": "Amazon EBSがマルチアベイラビリティーゾーンボリュームをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-EBS-now-supports-multi-Availability-Zone-vo/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Reintroducing-AWS-Amplify-for-web-apps-that-go-liv",
+        "title": "AWS Amplifyが再登場、1分未満でWebアプリを公開可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv",
+        "summary": "AWS Amplifyが再登場、1分未満でWebアプリを公開可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
+      }
+    ],
+    "totalPages": 1
+  },
   "metadata:2026/11": {
     "year": 2026,
     "month": 11,
