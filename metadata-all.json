@@ -2,6 +2,116 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-01-AWS-Agent-Registry-now-includes-fleet-view-for-cen",
+        "title": "AWS Agent Registryにフリートビューが追加、一元的なエージェント統治が可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Agent-Registry-now-includes-fleet-view-for-cen",
+        "summary": "AWS Agent Registryにフリートビューが追加、一元的なエージェント統治が可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Agent-Registry-now-includes-fleet-view-for-cen/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Context-is-now-generally-available",
+        "title": "AWS Context が一般提供開始 — AIエージェントにビジネスの共有理解を提供",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Context-is-now-generally-available",
+        "summary": "AWS Context が一般提供開始 — AIエージェントにビジネスの共有理解を提供",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Context-is-now-generally-available/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Continuum-for-code-vulnerabilities-now-integra",
+        "title": "AWS ContinuumがOpenAI Daybreakと統合、Codex内で脆弱性を優先修正",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Continuum-for-code-vulnerabilities-now-integra",
+        "summary": "AWS ContinuumがOpenAI Daybreakと統合、Codex内で脆弱性を優先修正",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Continuum-for-code-vulnerabilities-now-integra/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Continuum-for-penetration-testing-continuous-p",
+        "title": "AWS Continuumの継続的ペネトレーションテストと脅威モデリングが一般提供開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Continuum-for-penetration-testing-continuous-p",
+        "summary": "AWS Continuumの継続的ペネトレーションテストと脅威モデリングが一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Continuum-for-penetration-testing-continuous-p/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Greenlight-Preview",
+        "title": "AWS Greenlight - エージェント制御の自動推論サービス",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Greenlight-Preview",
+        "summary": "AWS Greenlight エージェント制御の自動推論サービス",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Greenlight-Preview/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Identity-and-Access-Management-IAM-announces-s",
+        "title": "AWS IAMがエージェントおよびワークロードアイデンティティをサポート（プレビュー）",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Identity-and-Access-Management-IAM-announces-s",
+        "summary": "AWS IAMがエージェントおよびワークロードアイデンティティをサポート（プレビュー）",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Identity-and-Access-Management-IAM-announces-s/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Quick-Now-Consumes-Agent-Context-from-AWS-Cont",
+        "title": "AWS QuickがAWS Contextのエージェントコンテキストを利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Quick-Now-Consumes-Agent-Context-from-AWS-Cont",
+        "summary": "AWS QuickがAWS Contextのエージェントコンテキストを利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Quick-Now-Consumes-Agent-Context-from-AWS-Cont/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-announces-AI-cost-governance-in-AWS-Billing-an",
+        "title": "AWS Billing and Cost Management に AI コストガバナンスが追加",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-announces-AI-cost-governance-in-AWS-Billing-an",
+        "summary": "AWS Billing and Cost Management に AI コストガバナンスが追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-announces-AI-cost-governance-in-AWS-Billing-an/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-announces-preview-of-AWS-Credential-Daemon-for",
+        "title": "AWS Credential Daemonのプレビューを発表 — ホスト上の認証情報を安全に管理",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-announces-preview-of-AWS-Credential-Daemon-for",
+        "summary": "AWS Credential Daemonのプレビューを発表 — ホスト上の認証情報を安全に管理",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-announces-preview-of-AWS-Credential-Daemon-for/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-builds-for-more-ambitious-agents",
+        "title": "AWSがAmazon ErgoとAWS Greenlightを発表、野心的なエージェント構築を支援",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-builds-for-more-ambitious-agents",
+        "summary": "AWSがAmazon ErgoとAWS Greenlightを発表、野心的なエージェント構築を支援",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-builds-for-more-ambitious-agents/thumbnail.png"
+      },
+      {
         "id": "2026-12-01-AWS-builds-new-paths-from-idea-to-app-for-develope",
         "title": "AWS Amplifyが1分未満でアプリ公開、Kiro Crew for Teamsも発表",
         "date": "2026-12-01",
@@ -13,6 +123,94 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-builds-new-paths-from-idea-to-app-for-develope/thumbnail.png"
       },
       {
+        "id": "2026-12-01-AWS-is-making-a-higher-standard-of-security-possib",
+        "title": "AWS Continuum拡張とAWS Assuranceでより高いセキュリティ基準を実現",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-is-making-a-higher-standard-of-security-possib",
+        "summary": "AWS Continuum拡張とAWS Assuranceでより高いセキュリティ基準を実現",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-is-making-a-higher-standard-of-security-possib/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Athena-powered-by-DuckDB-now-available-in-p",
+        "title": "Amazon Athena が DuckDB を搭載、プレビューで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Athena-powered-by-DuckDB-now-available-in-p",
+        "summary": "Amazon Athena が DuckDB を搭載、プレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Athena-powered-by-DuckDB-now-available-in-p/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-AgentCore-adds-cost-visibility-for",
+        "title": "Amazon Bedrock AgentCore がエージェント・フリートのコスト可視化と評価値下げを発表",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-AgentCore-adds-cost-visibility-for",
+        "summary": "Amazon Bedrock AgentCore がエージェント・フリートのコスト可視化と評価値下げを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-AgentCore-adds-cost-visibility-for/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-AgentCore-harness-now-supports-Amaz",
+        "title": "Amazon Bedrock AgentCore harness が Amazon Ergo のサポートを開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-AgentCore-harness-now-supports-Amaz",
+        "summary": "Amazon Bedrock AgentCore harness が Amazon Ergo のサポートを開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-AgentCore-harness-now-supports-Amaz/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-AgentCore-now-brings-third-party-gu",
+        "title": "Amazon Bedrock AgentCore Policyがサードパーティ製ガードレールに対応",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-AgentCore-now-brings-third-party-gu",
+        "summary": "Amazon Bedrock AgentCore Policyがサードパーティ製ガードレールに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-AgentCore-now-brings-third-party-gu/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-AgentCore-runtime-now-supports-Stra",
+        "title": "Amazon Bedrock AgentCore runtime が Strands Box のサポートを開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-AgentCore-runtime-now-supports-Stra",
+        "summary": "Amazon Bedrock AgentCore runtime が Strands Box のサポートを開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-AgentCore-runtime-now-supports-Stra/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-Gateway-and-smart-routing-are-now-a",
+        "title": "Amazon Bedrock Gatewayとスマートルーティングがゲート付きプレビューで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-Gateway-and-smart-routing-are-now-a",
+        "summary": "Amazon Bedrock Gatewayとスマートルーティングがゲート付きプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-Gateway-and-smart-routing-are-now-a/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-CloudWatch-Omni-now-includes-agent-experime",
+        "title": "Amazon CloudWatch Omniがエージェント実験・コスト可視化・SLOに対応",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-CloudWatch-Omni-now-includes-agent-experime",
+        "summary": "Amazon CloudWatch Omniがエージェント実験・コスト可視化・SLOに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-CloudWatch-Omni-now-includes-agent-experime/thumbnail.png"
+      },
+      {
         "id": "2026-12-01-Amazon-EBS-now-supports-multi-Availability-Zone-vo",
         "title": "Amazon EBSがマルチアベイラビリティーゾーンボリュームをサポート",
         "date": "2026-12-01",
@@ -22,6 +220,116 @@
         "path": "2026/12/01/Amazon-EBS-now-supports-multi-Availability-Zone-vo",
         "summary": "Amazon EBSがマルチアベイラビリティーゾーンボリュームをサポート",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-EBS-now-supports-multi-Availability-Zone-vo/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-EKS-announces-support-for-agent-and-workloa",
+        "title": "Amazon EKS が IAM のエージェントおよびワークロードアイデンティティをサポート（プレビュー）",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-EKS-announces-support-for-agent-and-workloa",
+        "summary": "Amazon EKS が IAM のエージェントおよびワークロードアイデンティティをサポート（プレビュー）",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-EKS-announces-support-for-agent-and-workloa/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Ergo-open-weight-foundation-model-is-now-av",
+        "title": "Amazon Ergo オープンウェイト基盤モデルが Amazon Bedrock で利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Ergo-open-weight-foundation-model-is-now-av",
+        "summary": "Amazon Ergo オープンウェイト基盤モデルが Amazon Bedrock で利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Ergo-open-weight-foundation-model-is-now-av/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Redshift-Serverless-now-lets-you-run-SQL-wi",
+        "title": "Amazon Redshift Serverless でセットアップ不要の express 構成が利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Redshift-Serverless-now-lets-you-run-SQL-wi",
+        "summary": "Amazon Redshift Serverless でセットアップ不要の express 構成が利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Redshift-Serverless-now-lets-you-run-SQL-wi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Redshift-extension-for-DuckDB-brings-wareho",
+        "title": "Amazon Redshift向けDuckDB拡張が登場、ローカルSQLで大規模分析が可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Redshift-extension-for-DuckDB-brings-wareho",
+        "summary": "Amazon Redshift向けDuckDB拡張が登場、ローカルSQLで大規模分析が可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Redshift-extension-for-DuckDB-brings-wareho/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Claude-Managed-Agents-for-Amazon-Bedrock-is-now-av",
+        "title": "Amazon BedrockでClaude Managed Agentsがプレビュー提供開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Claude-Managed-Agents-for-Amazon-Bedrock-is-now-av",
+        "summary": "Amazon BedrockでClaude Managed Agentsがプレビュー提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Claude-Managed-Agents-for-Amazon-Bedrock-is-now-av/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Daybreak-Red-GPT-6-Cyber-and-Daybreak-Blue-GPT-6-S",
+        "title": "OpenAIのDaybreak Red: GPT-6 CyberとDaybreak Blue: GPT-6 Sol & GPT-6 LunaがAmazon Bedrockで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Daybreak-Red-GPT-6-Cyber-and-Daybreak-Blue-GPT-6-S",
+        "summary": "OpenAIのDaybreak Red: GPT 6 CyberとDaybreak Blue: GPT 6 Sol & GPT 6 LunaがAmazon Bedrockで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Daybreak-Red-GPT-6-Cyber-and-Daybreak-Blue-GPT-6-S/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Introducing-AWS-Continuum-for-agents-Gated-Preview",
+        "title": "AWS Continuum for agents のゲートプレビュー開始 - 複数クラウド環境のAIエージェント可視化",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Introducing-AWS-Continuum-for-agents-Gated-Preview",
+        "summary": "AWS Continuum for agents のゲートプレビュー開始 複数クラウド環境のAIエージェント可視化",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Introducing-AWS-Continuum-for-agents-Gated-Preview/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Introducing-AWS-Continuum-for-software-supply-chai",
+        "title": "AWS Continuum for software supply chain がプレビュー提供開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Introducing-AWS-Continuum-for-software-supply-chai",
+        "summary": "AWS Continuum for software supply chain がプレビュー提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Introducing-AWS-Continuum-for-software-supply-chai/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Introducing-AWS-Continuum-for-threats-Gated-Previe",
+        "title": "AWS Continuum for threats がゲート付きプレビューで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Introducing-AWS-Continuum-for-threats-Gated-Previe",
+        "summary": "AWS Continuum for threats がゲート付きプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Introducing-AWS-Continuum-for-threats-Gated-Previe/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Introducing-AWS-Continuum-web-app-Gated-Preview",
+        "title": "AWS ContinuumウェブアプリがGated Previewで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Introducing-AWS-Continuum-web-app-Gated-Preview",
+        "summary": "AWS ContinuumウェブアプリがGated Previewで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Introducing-AWS-Continuum-web-app-Gated-Preview/thumbnail.png"
       },
       {
         "id": "2026-12-01-Reintroducing-AWS-Amplify-for-web-apps-that-go-liv",
@@ -10430,8 +10738,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-01T07:25:10.164Z",
-    "totalCount": 948
+    "updatedAt": "2026-12-02T05:11:19.989Z",
+    "totalCount": 976
   },
   "metadata:months": [
     "2026/12",
@@ -10451,6 +10759,116 @@
     "month": 12,
     "articles": [
       {
+        "id": "2026-12-01-AWS-Agent-Registry-now-includes-fleet-view-for-cen",
+        "title": "AWS Agent Registryにフリートビューが追加、一元的なエージェント統治が可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Agent-Registry-now-includes-fleet-view-for-cen",
+        "summary": "AWS Agent Registryにフリートビューが追加、一元的なエージェント統治が可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Agent-Registry-now-includes-fleet-view-for-cen/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Context-is-now-generally-available",
+        "title": "AWS Context が一般提供開始 — AIエージェントにビジネスの共有理解を提供",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Context-is-now-generally-available",
+        "summary": "AWS Context が一般提供開始 — AIエージェントにビジネスの共有理解を提供",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Context-is-now-generally-available/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Continuum-for-code-vulnerabilities-now-integra",
+        "title": "AWS ContinuumがOpenAI Daybreakと統合、Codex内で脆弱性を優先修正",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Continuum-for-code-vulnerabilities-now-integra",
+        "summary": "AWS ContinuumがOpenAI Daybreakと統合、Codex内で脆弱性を優先修正",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Continuum-for-code-vulnerabilities-now-integra/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Continuum-for-penetration-testing-continuous-p",
+        "title": "AWS Continuumの継続的ペネトレーションテストと脅威モデリングが一般提供開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Continuum-for-penetration-testing-continuous-p",
+        "summary": "AWS Continuumの継続的ペネトレーションテストと脅威モデリングが一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Continuum-for-penetration-testing-continuous-p/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Greenlight-Preview",
+        "title": "AWS Greenlight - エージェント制御の自動推論サービス",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Greenlight-Preview",
+        "summary": "AWS Greenlight エージェント制御の自動推論サービス",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Greenlight-Preview/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Identity-and-Access-Management-IAM-announces-s",
+        "title": "AWS IAMがエージェントおよびワークロードアイデンティティをサポート（プレビュー）",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Identity-and-Access-Management-IAM-announces-s",
+        "summary": "AWS IAMがエージェントおよびワークロードアイデンティティをサポート（プレビュー）",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Identity-and-Access-Management-IAM-announces-s/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-Quick-Now-Consumes-Agent-Context-from-AWS-Cont",
+        "title": "AWS QuickがAWS Contextのエージェントコンテキストを利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-Quick-Now-Consumes-Agent-Context-from-AWS-Cont",
+        "summary": "AWS QuickがAWS Contextのエージェントコンテキストを利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-Quick-Now-Consumes-Agent-Context-from-AWS-Cont/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-announces-AI-cost-governance-in-AWS-Billing-an",
+        "title": "AWS Billing and Cost Management に AI コストガバナンスが追加",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-announces-AI-cost-governance-in-AWS-Billing-an",
+        "summary": "AWS Billing and Cost Management に AI コストガバナンスが追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-announces-AI-cost-governance-in-AWS-Billing-an/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-announces-preview-of-AWS-Credential-Daemon-for",
+        "title": "AWS Credential Daemonのプレビューを発表 — ホスト上の認証情報を安全に管理",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-announces-preview-of-AWS-Credential-Daemon-for",
+        "summary": "AWS Credential Daemonのプレビューを発表 — ホスト上の認証情報を安全に管理",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-announces-preview-of-AWS-Credential-Daemon-for/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-builds-for-more-ambitious-agents",
+        "title": "AWSがAmazon ErgoとAWS Greenlightを発表、野心的なエージェント構築を支援",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-builds-for-more-ambitious-agents",
+        "summary": "AWSがAmazon ErgoとAWS Greenlightを発表、野心的なエージェント構築を支援",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-builds-for-more-ambitious-agents/thumbnail.png"
+      },
+      {
         "id": "2026-12-01-AWS-builds-new-paths-from-idea-to-app-for-develope",
         "title": "AWS Amplifyが1分未満でアプリ公開、Kiro Crew for Teamsも発表",
         "date": "2026-12-01",
@@ -10460,6 +10878,94 @@
         "path": "2026/12/01/AWS-builds-new-paths-from-idea-to-app-for-develope",
         "summary": "AWS Amplifyが1分未満でアプリ公開、Kiro Crew for Teamsも発表",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-builds-new-paths-from-idea-to-app-for-develope/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-AWS-is-making-a-higher-standard-of-security-possib",
+        "title": "AWS Continuum拡張とAWS Assuranceでより高いセキュリティ基準を実現",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/AWS-is-making-a-higher-standard-of-security-possib",
+        "summary": "AWS Continuum拡張とAWS Assuranceでより高いセキュリティ基準を実現",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/AWS-is-making-a-higher-standard-of-security-possib/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Athena-powered-by-DuckDB-now-available-in-p",
+        "title": "Amazon Athena が DuckDB を搭載、プレビューで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Athena-powered-by-DuckDB-now-available-in-p",
+        "summary": "Amazon Athena が DuckDB を搭載、プレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Athena-powered-by-DuckDB-now-available-in-p/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-AgentCore-adds-cost-visibility-for",
+        "title": "Amazon Bedrock AgentCore がエージェント・フリートのコスト可視化と評価値下げを発表",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-AgentCore-adds-cost-visibility-for",
+        "summary": "Amazon Bedrock AgentCore がエージェント・フリートのコスト可視化と評価値下げを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-AgentCore-adds-cost-visibility-for/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-AgentCore-harness-now-supports-Amaz",
+        "title": "Amazon Bedrock AgentCore harness が Amazon Ergo のサポートを開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-AgentCore-harness-now-supports-Amaz",
+        "summary": "Amazon Bedrock AgentCore harness が Amazon Ergo のサポートを開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-AgentCore-harness-now-supports-Amaz/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-AgentCore-now-brings-third-party-gu",
+        "title": "Amazon Bedrock AgentCore Policyがサードパーティ製ガードレールに対応",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-AgentCore-now-brings-third-party-gu",
+        "summary": "Amazon Bedrock AgentCore Policyがサードパーティ製ガードレールに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-AgentCore-now-brings-third-party-gu/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-AgentCore-runtime-now-supports-Stra",
+        "title": "Amazon Bedrock AgentCore runtime が Strands Box のサポートを開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-AgentCore-runtime-now-supports-Stra",
+        "summary": "Amazon Bedrock AgentCore runtime が Strands Box のサポートを開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-AgentCore-runtime-now-supports-Stra/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Bedrock-Gateway-and-smart-routing-are-now-a",
+        "title": "Amazon Bedrock Gatewayとスマートルーティングがゲート付きプレビューで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Bedrock-Gateway-and-smart-routing-are-now-a",
+        "summary": "Amazon Bedrock Gatewayとスマートルーティングがゲート付きプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Bedrock-Gateway-and-smart-routing-are-now-a/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-CloudWatch-Omni-now-includes-agent-experime",
+        "title": "Amazon CloudWatch Omniがエージェント実験・コスト可視化・SLOに対応",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-CloudWatch-Omni-now-includes-agent-experime",
+        "summary": "Amazon CloudWatch Omniがエージェント実験・コスト可視化・SLOに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-CloudWatch-Omni-now-includes-agent-experime/thumbnail.png"
       },
       {
         "id": "2026-12-01-Amazon-EBS-now-supports-multi-Availability-Zone-vo",
@@ -10473,6 +10979,116 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-EBS-now-supports-multi-Availability-Zone-vo/thumbnail.png"
       },
       {
+        "id": "2026-12-01-Amazon-EKS-announces-support-for-agent-and-workloa",
+        "title": "Amazon EKS が IAM のエージェントおよびワークロードアイデンティティをサポート（プレビュー）",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-EKS-announces-support-for-agent-and-workloa",
+        "summary": "Amazon EKS が IAM のエージェントおよびワークロードアイデンティティをサポート（プレビュー）",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-EKS-announces-support-for-agent-and-workloa/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Ergo-open-weight-foundation-model-is-now-av",
+        "title": "Amazon Ergo オープンウェイト基盤モデルが Amazon Bedrock で利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Ergo-open-weight-foundation-model-is-now-av",
+        "summary": "Amazon Ergo オープンウェイト基盤モデルが Amazon Bedrock で利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Ergo-open-weight-foundation-model-is-now-av/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Redshift-Serverless-now-lets-you-run-SQL-wi",
+        "title": "Amazon Redshift Serverless でセットアップ不要の express 構成が利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Redshift-Serverless-now-lets-you-run-SQL-wi",
+        "summary": "Amazon Redshift Serverless でセットアップ不要の express 構成が利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Redshift-Serverless-now-lets-you-run-SQL-wi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Amazon-Redshift-extension-for-DuckDB-brings-wareho",
+        "title": "Amazon Redshift向けDuckDB拡張が登場、ローカルSQLで大規模分析が可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Amazon-Redshift-extension-for-DuckDB-brings-wareho",
+        "summary": "Amazon Redshift向けDuckDB拡張が登場、ローカルSQLで大規模分析が可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Amazon-Redshift-extension-for-DuckDB-brings-wareho/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Claude-Managed-Agents-for-Amazon-Bedrock-is-now-av",
+        "title": "Amazon BedrockでClaude Managed Agentsがプレビュー提供開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Claude-Managed-Agents-for-Amazon-Bedrock-is-now-av",
+        "summary": "Amazon BedrockでClaude Managed Agentsがプレビュー提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Claude-Managed-Agents-for-Amazon-Bedrock-is-now-av/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Daybreak-Red-GPT-6-Cyber-and-Daybreak-Blue-GPT-6-S",
+        "title": "OpenAIのDaybreak Red: GPT-6 CyberとDaybreak Blue: GPT-6 Sol & GPT-6 LunaがAmazon Bedrockで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Daybreak-Red-GPT-6-Cyber-and-Daybreak-Blue-GPT-6-S",
+        "summary": "OpenAIのDaybreak Red: GPT 6 CyberとDaybreak Blue: GPT 6 Sol & GPT 6 LunaがAmazon Bedrockで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Daybreak-Red-GPT-6-Cyber-and-Daybreak-Blue-GPT-6-S/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Introducing-AWS-Continuum-for-agents-Gated-Preview",
+        "title": "AWS Continuum for agents のゲートプレビュー開始 - 複数クラウド環境のAIエージェント可視化",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Introducing-AWS-Continuum-for-agents-Gated-Preview",
+        "summary": "AWS Continuum for agents のゲートプレビュー開始 複数クラウド環境のAIエージェント可視化",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Introducing-AWS-Continuum-for-agents-Gated-Preview/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Introducing-AWS-Continuum-for-software-supply-chai",
+        "title": "AWS Continuum for software supply chain がプレビュー提供開始",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Introducing-AWS-Continuum-for-software-supply-chai",
+        "summary": "AWS Continuum for software supply chain がプレビュー提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Introducing-AWS-Continuum-for-software-supply-chai/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Introducing-AWS-Continuum-for-threats-Gated-Previe",
+        "title": "AWS Continuum for threats がゲート付きプレビューで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Introducing-AWS-Continuum-for-threats-Gated-Previe",
+        "summary": "AWS Continuum for threats がゲート付きプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Introducing-AWS-Continuum-for-threats-Gated-Previe/thumbnail.png"
+      },
+      {
+        "id": "2026-12-01-Introducing-AWS-Continuum-web-app-Gated-Preview",
+        "title": "AWS ContinuumウェブアプリがGated Previewで利用可能に",
+        "date": "2026-12-01",
+        "year": 2026,
+        "month": 12,
+        "day": 1,
+        "path": "2026/12/01/Introducing-AWS-Continuum-web-app-Gated-Preview",
+        "summary": "AWS ContinuumウェブアプリがGated Previewで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Introducing-AWS-Continuum-web-app-Gated-Preview/thumbnail.png"
+      },
+      {
         "id": "2026-12-01-Reintroducing-AWS-Amplify-for-web-apps-that-go-liv",
         "title": "AWS Amplifyが再登場、1分未満でWebアプリを公開可能に",
         "date": "2026-12-01",
@@ -10484,7 +11100,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
       }
     ],
-    "totalPages": 1
+    "totalPages": 4
   },
   "metadata:2026/11": {
     "year": 2026,
