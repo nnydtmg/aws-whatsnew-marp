@@ -2,6 +2,105 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-03-AWS-AI-Factories-now-bring-Anthropic-and-OpenAI-mo",
+        "title": "AWS AI FactoriesがAnthropicとOpenAIモデルをオンプレミスで提供",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-AI-Factories-now-bring-Anthropic-and-OpenAI-mo",
+        "summary": "AWS AI FactoriesがAnthropicとOpenAIモデルをオンプレミスで提供",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-AI-Factories-now-bring-Anthropic-and-OpenAI-mo/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Cloud-WAN-now-supports-Policy-Dry-Run",
+        "title": "AWS Cloud WANがPolicy Dry Runをサポート、変更影響を事前プレビュー",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Cloud-WAN-now-supports-Policy-Dry-Run",
+        "summary": "AWS Cloud WANがPolicy Dry Runをサポート、変更影響を事前プレビュー",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Cloud-WAN-now-supports-Policy-Dry-Run/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-adds-constellations-for-cross-team-i",
+        "title": "AWS Ops Agentが部門横断インシデント対応向けコンステレーション機能を追加",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-adds-constellations-for-cross-team-i",
+        "summary": "AWS Ops Agentが部門横断インシデント対応向けコンステレーション機能を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-adds-constellations-for-cross-team-i/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-adds-directed-mitigation-plans-to-sp",
+        "title": "AWS Ops Agent が指向型緩和プランを追加しインシデント対応を迅速化",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-adds-directed-mitigation-plans-to-sp",
+        "summary": "AWS Ops Agent が指向型緩和プランを追加しインシデント対応を迅速化",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-adds-directed-mitigation-plans-to-sp/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-adds-expertise-for-networking-AI-Fin",
+        "title": "AWS Ops Agentがネットワーキング・AI・FinOps・アーキテクチャの専門知識を追加",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-adds-expertise-for-networking-AI-Fin",
+        "summary": "AWS Ops Agentがネットワーキング・AI・FinOps・アーキテクチャの専門知識を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-adds-expertise-for-networking-AI-Fin/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-code-change-risk-analysis-is-now-gen",
+        "title": "AWS Ops Agentのコード変更リスク分析が一般提供開始",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-code-change-risk-analysis-is-now-gen",
+        "summary": "AWS Ops Agentのコード変更リスク分析が一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-code-change-risk-analysis-is-now-gen/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-integrates-with-Well-Architected-opt",
+        "title": "AWS Ops AgentがWell-Architected最適化と統合",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-integrates-with-Well-Architected-opt",
+        "summary": "AWS Ops AgentがWell Architected最適化と統合",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-integrates-with-Well-Architected-opt/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-Amazon-SES-introduces-Global-Shared-Delivery-for-i",
+        "title": "Amazon SESがGlobal Shared Deliveryを発表、リージョン横断で配信性が向上",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/Amazon-SES-introduces-Global-Shared-Delivery-for-i",
+        "summary": "Amazon SESがGlobal Shared Deliveryを発表、リージョン横断で配信性が向上",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/Amazon-SES-introduces-Global-Shared-Delivery-for-i/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-Announcing-data-groups-to-simplify-multi-tenancy-i",
+        "title": "Amazon Aurora がマルチテナント向けデータグループをプレビュー発表",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/Announcing-data-groups-to-simplify-multi-tenancy-i",
+        "summary": "Amazon Aurora がマルチテナント向けデータグループをプレビュー発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/Announcing-data-groups-to-simplify-multi-tenancy-i/thumbnail.png"
+      },
+      {
         "id": "2026-12-01-AWS-Agent-Registry-now-includes-fleet-view-for-cen",
         "title": "AWS Agent Registryにフリートビューが追加、一元的なエージェント統治が可能に",
         "date": "2026-12-01",
@@ -10738,8 +10837,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-03T05:52:02.717Z",
-    "totalCount": 976
+    "updatedAt": "2026-12-04T06:32:28.959Z",
+    "totalCount": 985
   },
   "metadata:months": [
     "2026/12",
@@ -10758,6 +10857,105 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-03-AWS-AI-Factories-now-bring-Anthropic-and-OpenAI-mo",
+        "title": "AWS AI FactoriesがAnthropicとOpenAIモデルをオンプレミスで提供",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-AI-Factories-now-bring-Anthropic-and-OpenAI-mo",
+        "summary": "AWS AI FactoriesがAnthropicとOpenAIモデルをオンプレミスで提供",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-AI-Factories-now-bring-Anthropic-and-OpenAI-mo/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Cloud-WAN-now-supports-Policy-Dry-Run",
+        "title": "AWS Cloud WANがPolicy Dry Runをサポート、変更影響を事前プレビュー",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Cloud-WAN-now-supports-Policy-Dry-Run",
+        "summary": "AWS Cloud WANがPolicy Dry Runをサポート、変更影響を事前プレビュー",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Cloud-WAN-now-supports-Policy-Dry-Run/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-adds-constellations-for-cross-team-i",
+        "title": "AWS Ops Agentが部門横断インシデント対応向けコンステレーション機能を追加",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-adds-constellations-for-cross-team-i",
+        "summary": "AWS Ops Agentが部門横断インシデント対応向けコンステレーション機能を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-adds-constellations-for-cross-team-i/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-adds-directed-mitigation-plans-to-sp",
+        "title": "AWS Ops Agent が指向型緩和プランを追加しインシデント対応を迅速化",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-adds-directed-mitigation-plans-to-sp",
+        "summary": "AWS Ops Agent が指向型緩和プランを追加しインシデント対応を迅速化",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-adds-directed-mitigation-plans-to-sp/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-adds-expertise-for-networking-AI-Fin",
+        "title": "AWS Ops Agentがネットワーキング・AI・FinOps・アーキテクチャの専門知識を追加",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-adds-expertise-for-networking-AI-Fin",
+        "summary": "AWS Ops Agentがネットワーキング・AI・FinOps・アーキテクチャの専門知識を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-adds-expertise-for-networking-AI-Fin/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-code-change-risk-analysis-is-now-gen",
+        "title": "AWS Ops Agentのコード変更リスク分析が一般提供開始",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-code-change-risk-analysis-is-now-gen",
+        "summary": "AWS Ops Agentのコード変更リスク分析が一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-code-change-risk-analysis-is-now-gen/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-AWS-Ops-Agent-integrates-with-Well-Architected-opt",
+        "title": "AWS Ops AgentがWell-Architected最適化と統合",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/AWS-Ops-Agent-integrates-with-Well-Architected-opt",
+        "summary": "AWS Ops AgentがWell Architected最適化と統合",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/AWS-Ops-Agent-integrates-with-Well-Architected-opt/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-Amazon-SES-introduces-Global-Shared-Delivery-for-i",
+        "title": "Amazon SESがGlobal Shared Deliveryを発表、リージョン横断で配信性が向上",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/Amazon-SES-introduces-Global-Shared-Delivery-for-i",
+        "summary": "Amazon SESがGlobal Shared Deliveryを発表、リージョン横断で配信性が向上",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/Amazon-SES-introduces-Global-Shared-Delivery-for-i/thumbnail.png"
+      },
+      {
+        "id": "2026-12-03-Announcing-data-groups-to-simplify-multi-tenancy-i",
+        "title": "Amazon Aurora がマルチテナント向けデータグループをプレビュー発表",
+        "date": "2026-12-03",
+        "year": 2026,
+        "month": 12,
+        "day": 3,
+        "path": "2026/12/03/Announcing-data-groups-to-simplify-multi-tenancy-i",
+        "summary": "Amazon Aurora がマルチテナント向けデータグループをプレビュー発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/03/Announcing-data-groups-to-simplify-multi-tenancy-i/thumbnail.png"
+      },
       {
         "id": "2026-12-01-AWS-Agent-Registry-now-includes-fleet-view-for-cen",
         "title": "AWS Agent Registryにフリートビューが追加、一元的なエージェント統治が可能に",
