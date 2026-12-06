@@ -2,6 +2,50 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-05-AWS-CodeDeploy-agent-now-supports-macOS",
+        "title": "AWS CodeDeployエージェントがmacOSをサポート",
+        "date": "2026-12-05",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "path": "2026/12/05/AWS-CodeDeploy-agent-now-supports-macOS",
+        "summary": "AWS CodeDeployエージェントがmacOSをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/05/AWS-CodeDeploy-agent-now-supports-macOS/thumbnail.png"
+      },
+      {
+        "id": "2026-12-05-AWS-Interconnect---last-mile-is-now-generally-avai",
+        "title": "AWS Interconnect - last mile が Megaport で一般提供開始",
+        "date": "2026-12-05",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "path": "2026/12/05/AWS-Interconnect---last-mile-is-now-generally-avai",
+        "summary": "AWS Interconnect last mile が Megaport で一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/05/AWS-Interconnect---last-mile-is-now-generally-avai/thumbnail.png"
+      },
+      {
+        "id": "2026-12-05-GLM-54-by-Zai-is-now-generally-available-on-Amazon",
+        "title": "Amazon BedrockでZ.aiのGLM 5.4が一般提供開始",
+        "date": "2026-12-05",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "path": "2026/12/05/GLM-54-by-Zai-is-now-generally-available-on-Amazon",
+        "summary": "Amazon BedrockでZ.aiのGLM 5.4が一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/05/GLM-54-by-Zai-is-now-generally-available-on-Amazon/thumbnail.png"
+      },
+      {
+        "id": "2026-12-05-Simplify-your-network-operations-with-AWS-Ops-Agen",
+        "title": "AWS Ops Agent for networking がプレビューで利用可能に",
+        "date": "2026-12-05",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "path": "2026/12/05/Simplify-your-network-operations-with-AWS-Ops-Agen",
+        "summary": "AWS Ops Agent for networking がプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/05/Simplify-your-network-operations-with-AWS-Ops-Agen/thumbnail.png"
+      },
+      {
         "id": "2026-12-03-AWS-AI-Factories-now-bring-Anthropic-and-OpenAI-mo",
         "title": "AWS AI FactoriesがAnthropicとOpenAIモデルをオンプレミスで提供",
         "date": "2026-12-03",
@@ -10837,8 +10881,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-05T21:00:34.161Z",
-    "totalCount": 985
+    "updatedAt": "2026-12-06T02:07:51.575Z",
+    "totalCount": 989
   },
   "metadata:months": [
     "2026/12",
@@ -10857,6 +10901,50 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-05-AWS-CodeDeploy-agent-now-supports-macOS",
+        "title": "AWS CodeDeployエージェントがmacOSをサポート",
+        "date": "2026-12-05",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "path": "2026/12/05/AWS-CodeDeploy-agent-now-supports-macOS",
+        "summary": "AWS CodeDeployエージェントがmacOSをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/05/AWS-CodeDeploy-agent-now-supports-macOS/thumbnail.png"
+      },
+      {
+        "id": "2026-12-05-AWS-Interconnect---last-mile-is-now-generally-avai",
+        "title": "AWS Interconnect - last mile が Megaport で一般提供開始",
+        "date": "2026-12-05",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "path": "2026/12/05/AWS-Interconnect---last-mile-is-now-generally-avai",
+        "summary": "AWS Interconnect last mile が Megaport で一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/05/AWS-Interconnect---last-mile-is-now-generally-avai/thumbnail.png"
+      },
+      {
+        "id": "2026-12-05-GLM-54-by-Zai-is-now-generally-available-on-Amazon",
+        "title": "Amazon BedrockでZ.aiのGLM 5.4が一般提供開始",
+        "date": "2026-12-05",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "path": "2026/12/05/GLM-54-by-Zai-is-now-generally-available-on-Amazon",
+        "summary": "Amazon BedrockでZ.aiのGLM 5.4が一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/05/GLM-54-by-Zai-is-now-generally-available-on-Amazon/thumbnail.png"
+      },
+      {
+        "id": "2026-12-05-Simplify-your-network-operations-with-AWS-Ops-Agen",
+        "title": "AWS Ops Agent for networking がプレビューで利用可能に",
+        "date": "2026-12-05",
+        "year": 2026,
+        "month": 12,
+        "day": 5,
+        "path": "2026/12/05/Simplify-your-network-operations-with-AWS-Ops-Agen",
+        "summary": "AWS Ops Agent for networking がプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/05/Simplify-your-network-operations-with-AWS-Ops-Agen/thumbnail.png"
+      },
       {
         "id": "2026-12-03-AWS-AI-Factories-now-bring-Anthropic-and-OpenAI-mo",
         "title": "AWS AI FactoriesがAnthropicとOpenAIモデルをオンプレミスで提供",
@@ -11298,7 +11386,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
       }
     ],
-    "totalPages": 4
+    "totalPages": 5
   },
   "metadata:2026/11": {
     "year": 2026,
