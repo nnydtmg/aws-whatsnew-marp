@@ -2,6 +2,50 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-07-AWS-HealthOmics-introduces-custom-S3-prefixes-for",
+        "title": "AWS HealthOmicsがラン出力向けカスタムS3プレフィックスをサポート",
+        "date": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "path": "2026/12/07/AWS-HealthOmics-introduces-custom-S3-prefixes-for",
+        "summary": "AWS HealthOmicsがラン出力向けカスタムS3プレフィックスをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/07/AWS-HealthOmics-introduces-custom-S3-prefixes-for/thumbnail.png"
+      },
+      {
+        "id": "2026-12-07-AWS-Quick-introduces-usage-datasets-for-organizati",
+        "title": "AWS Quick が組織全体のオブザーバビリティ向け利用状況データセットを提供開始",
+        "date": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "path": "2026/12/07/AWS-Quick-introduces-usage-datasets-for-organizati",
+        "summary": "AWS Quick が組織全体のオブザーバビリティ向け利用状況データセットを提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/07/AWS-Quick-introduces-usage-datasets-for-organizati/thumbnail.png"
+      },
+      {
+        "id": "2026-12-07-Introducing-the-new-Amazon-Bedrock-console",
+        "title": "Amazon Bedrock の新コンソールが全商用リージョンで利用可能に",
+        "date": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "path": "2026/12/07/Introducing-the-new-Amazon-Bedrock-console",
+        "summary": "Amazon Bedrock の新コンソールが全商用リージョンで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/07/Introducing-the-new-Amazon-Bedrock-console/thumbnail.png"
+      },
+      {
+        "id": "2026-12-07-Web-Search-on-Amazon-Bedrock-now-available-for-Ope",
+        "title": "Amazon BedrockのWeb Searchがbedrock-runtimeのOpenAI GPTで利用可能に",
+        "date": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "path": "2026/12/07/Web-Search-on-Amazon-Bedrock-now-available-for-Ope",
+        "summary": "Amazon BedrockのWeb Searchがbedrock runtimeのOpenAI GPTで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/07/Web-Search-on-Amazon-Bedrock-now-available-for-Ope/thumbnail.png"
+      },
+      {
         "id": "2026-12-05-AWS-CodeDeploy-agent-now-supports-macOS",
         "title": "AWS CodeDeployエージェントがmacOSをサポート",
         "date": "2026-12-05",
@@ -10881,8 +10925,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-07T10:41:49.465Z",
-    "totalCount": 989
+    "updatedAt": "2026-12-08T00:09:02.401Z",
+    "totalCount": 993
   },
   "metadata:months": [
     "2026/12",
@@ -10901,6 +10945,50 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-07-AWS-HealthOmics-introduces-custom-S3-prefixes-for",
+        "title": "AWS HealthOmicsがラン出力向けカスタムS3プレフィックスをサポート",
+        "date": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "path": "2026/12/07/AWS-HealthOmics-introduces-custom-S3-prefixes-for",
+        "summary": "AWS HealthOmicsがラン出力向けカスタムS3プレフィックスをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/07/AWS-HealthOmics-introduces-custom-S3-prefixes-for/thumbnail.png"
+      },
+      {
+        "id": "2026-12-07-AWS-Quick-introduces-usage-datasets-for-organizati",
+        "title": "AWS Quick が組織全体のオブザーバビリティ向け利用状況データセットを提供開始",
+        "date": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "path": "2026/12/07/AWS-Quick-introduces-usage-datasets-for-organizati",
+        "summary": "AWS Quick が組織全体のオブザーバビリティ向け利用状況データセットを提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/07/AWS-Quick-introduces-usage-datasets-for-organizati/thumbnail.png"
+      },
+      {
+        "id": "2026-12-07-Introducing-the-new-Amazon-Bedrock-console",
+        "title": "Amazon Bedrock の新コンソールが全商用リージョンで利用可能に",
+        "date": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "path": "2026/12/07/Introducing-the-new-Amazon-Bedrock-console",
+        "summary": "Amazon Bedrock の新コンソールが全商用リージョンで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/07/Introducing-the-new-Amazon-Bedrock-console/thumbnail.png"
+      },
+      {
+        "id": "2026-12-07-Web-Search-on-Amazon-Bedrock-now-available-for-Ope",
+        "title": "Amazon BedrockのWeb Searchがbedrock-runtimeのOpenAI GPTで利用可能に",
+        "date": "2026-12-07",
+        "year": 2026,
+        "month": 12,
+        "day": 7,
+        "path": "2026/12/07/Web-Search-on-Amazon-Bedrock-now-available-for-Ope",
+        "summary": "Amazon BedrockのWeb Searchがbedrock runtimeのOpenAI GPTで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/07/Web-Search-on-Amazon-Bedrock-now-available-for-Ope/thumbnail.png"
+      },
       {
         "id": "2026-12-05-AWS-CodeDeploy-agent-now-supports-macOS",
         "title": "AWS CodeDeployエージェントがmacOSをサポート",
