@@ -2,6 +2,17 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-08-AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A",
+        "title": "AWS Free TierがAmplifyとDynamoDBでクレジット獲得の新方法を追加",
+        "date": "2026-12-08",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "path": "2026/12/08/AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A",
+        "summary": "AWS Free TierがAmplifyとDynamoDBでクレジット獲得の新方法を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/08/AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A/thumbnail.png"
+      },
+      {
         "id": "2026-12-07-AWS-HealthOmics-introduces-custom-S3-prefixes-for",
         "title": "AWS HealthOmicsがラン出力向けカスタムS3プレフィックスをサポート",
         "date": "2026-12-07",
@@ -10925,8 +10936,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-08T00:09:02.401Z",
-    "totalCount": 993
+    "updatedAt": "2026-12-08T11:27:51.436Z",
+    "totalCount": 994
   },
   "metadata:months": [
     "2026/12",
@@ -10945,6 +10956,17 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-08-AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A",
+        "title": "AWS Free TierがAmplifyとDynamoDBでクレジット獲得の新方法を追加",
+        "date": "2026-12-08",
+        "year": 2026,
+        "month": 12,
+        "day": 8,
+        "path": "2026/12/08/AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A",
+        "summary": "AWS Free TierがAmplifyとDynamoDBでクレジット獲得の新方法を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/08/AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A/thumbnail.png"
+      },
       {
         "id": "2026-12-07-AWS-HealthOmics-introduces-custom-S3-prefixes-for",
         "title": "AWS HealthOmicsがラン出力向けカスタムS3プレフィックスをサポート",
