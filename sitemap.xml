@@ -6,13 +6,31 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-09-AWS-Direct-Connect-announces-maintenance-signaling</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-09-Amazon-Aurora-DSQL-previews-always-online-upgrade</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>never</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-09-Amazon-ECS-now-provides-Quick-Search-in-the-AWS-Ma</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-09-Amazon-S3-Tables-now-support-CloudWatch-metrics-fo</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-09-You-can-now-talk-with-AWS-Quick-Preview</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>never</changefreq>
     <priority>0.8</priority>

@@ -2,6 +2,17 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-09-AWS-Direct-Connect-announces-maintenance-signaling",
+        "title": "AWS Direct Connectが計画メンテナンス通知用BGPコミュニティを発表",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/AWS-Direct-Connect-announces-maintenance-signaling",
+        "summary": "AWS Direct Connectが計画メンテナンス通知用BGPコミュニティを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/AWS-Direct-Connect-announces-maintenance-signaling/thumbnail.png"
+      },
+      {
         "id": "2026-12-09-Amazon-Aurora-DSQL-previews-always-online-upgrade",
         "title": "Amazon Aurora DSQLが常時オンラインのメジャーバージョンアップグレードをプレビュー",
         "date": "2026-12-09",
@@ -13,6 +24,17 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-Aurora-DSQL-previews-always-online-upgrade/thumbnail.png"
       },
       {
+        "id": "2026-12-09-Amazon-ECS-now-provides-Quick-Search-in-the-AWS-Ma",
+        "title": "Amazon ECSコンソールでQuick Searchが利用可能に",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/Amazon-ECS-now-provides-Quick-Search-in-the-AWS-Ma",
+        "summary": "Amazon ECSコンソールでQuick Searchが利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-ECS-now-provides-Quick-Search-in-the-AWS-Ma/thumbnail.png"
+      },
+      {
         "id": "2026-12-09-Amazon-S3-Tables-now-support-CloudWatch-metrics-fo",
         "title": "Amazon S3 Tables がテーブルレプリケーション向け CloudWatch メトリクスをサポート",
         "date": "2026-12-09",
@@ -22,6 +44,17 @@
         "path": "2026/12/09/Amazon-S3-Tables-now-support-CloudWatch-metrics-fo",
         "summary": "Amazon S3 Tables がテーブルレプリケーション向け CloudWatch メトリクスをサポート",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-S3-Tables-now-support-CloudWatch-metrics-fo/thumbnail.png"
+      },
+      {
+        "id": "2026-12-09-You-can-now-talk-with-AWS-Quick-Preview",
+        "title": "AWS Quickの音声モードがプレビューで利用可能に",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/You-can-now-talk-with-AWS-Quick-Preview",
+        "summary": "AWS Quickの音声モードがプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/You-can-now-talk-with-AWS-Quick-Preview/thumbnail.png"
       },
       {
         "id": "2026-12-08-AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A",
@@ -10958,8 +10991,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-09T07:17:55.615Z",
-    "totalCount": 996
+    "updatedAt": "2026-12-09T22:53:58.864Z",
+    "totalCount": 999
   },
   "metadata:months": [
     "2026/12",
@@ -10979,6 +11012,17 @@
     "month": 12,
     "articles": [
       {
+        "id": "2026-12-09-AWS-Direct-Connect-announces-maintenance-signaling",
+        "title": "AWS Direct Connectが計画メンテナンス通知用BGPコミュニティを発表",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/AWS-Direct-Connect-announces-maintenance-signaling",
+        "summary": "AWS Direct Connectが計画メンテナンス通知用BGPコミュニティを発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/AWS-Direct-Connect-announces-maintenance-signaling/thumbnail.png"
+      },
+      {
         "id": "2026-12-09-Amazon-Aurora-DSQL-previews-always-online-upgrade",
         "title": "Amazon Aurora DSQLが常時オンラインのメジャーバージョンアップグレードをプレビュー",
         "date": "2026-12-09",
@@ -10990,6 +11034,17 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-Aurora-DSQL-previews-always-online-upgrade/thumbnail.png"
       },
       {
+        "id": "2026-12-09-Amazon-ECS-now-provides-Quick-Search-in-the-AWS-Ma",
+        "title": "Amazon ECSコンソールでQuick Searchが利用可能に",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/Amazon-ECS-now-provides-Quick-Search-in-the-AWS-Ma",
+        "summary": "Amazon ECSコンソールでQuick Searchが利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-ECS-now-provides-Quick-Search-in-the-AWS-Ma/thumbnail.png"
+      },
+      {
         "id": "2026-12-09-Amazon-S3-Tables-now-support-CloudWatch-metrics-fo",
         "title": "Amazon S3 Tables がテーブルレプリケーション向け CloudWatch メトリクスをサポート",
         "date": "2026-12-09",
@@ -10999,6 +11054,17 @@
         "path": "2026/12/09/Amazon-S3-Tables-now-support-CloudWatch-metrics-fo",
         "summary": "Amazon S3 Tables がテーブルレプリケーション向け CloudWatch メトリクスをサポート",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-S3-Tables-now-support-CloudWatch-metrics-fo/thumbnail.png"
+      },
+      {
+        "id": "2026-12-09-You-can-now-talk-with-AWS-Quick-Preview",
+        "title": "AWS Quickの音声モードがプレビューで利用可能に",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/You-can-now-talk-with-AWS-Quick-Preview",
+        "summary": "AWS Quickの音声モードがプレビューで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/You-can-now-talk-with-AWS-Quick-Preview/thumbnail.png"
       },
       {
         "id": "2026-12-08-AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A",
