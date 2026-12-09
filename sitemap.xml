@@ -6,6 +6,18 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-09-Amazon-Aurora-DSQL-previews-always-online-upgrade</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-09-Amazon-S3-Tables-now-support-CloudWatch-metrics-fo</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-08-AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>never</changefreq>

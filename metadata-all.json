@@ -2,6 +2,28 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-09-Amazon-Aurora-DSQL-previews-always-online-upgrade",
+        "title": "Amazon Aurora DSQLが常時オンラインのメジャーバージョンアップグレードをプレビュー",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/Amazon-Aurora-DSQL-previews-always-online-upgrade",
+        "summary": "Amazon Aurora DSQLが常時オンラインのメジャーバージョンアップグレードをプレビュー",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-Aurora-DSQL-previews-always-online-upgrade/thumbnail.png"
+      },
+      {
+        "id": "2026-12-09-Amazon-S3-Tables-now-support-CloudWatch-metrics-fo",
+        "title": "Amazon S3 Tables がテーブルレプリケーション向け CloudWatch メトリクスをサポート",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/Amazon-S3-Tables-now-support-CloudWatch-metrics-fo",
+        "summary": "Amazon S3 Tables がテーブルレプリケーション向け CloudWatch メトリクスをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-S3-Tables-now-support-CloudWatch-metrics-fo/thumbnail.png"
+      },
+      {
         "id": "2026-12-08-AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A",
         "title": "AWS Free TierがAmplifyとDynamoDBでクレジット獲得の新方法を追加",
         "date": "2026-12-08",
@@ -10936,8 +10958,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-08T22:44:56.253Z",
-    "totalCount": 994
+    "updatedAt": "2026-12-09T07:17:55.615Z",
+    "totalCount": 996
   },
   "metadata:months": [
     "2026/12",
@@ -10956,6 +10978,28 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-09-Amazon-Aurora-DSQL-previews-always-online-upgrade",
+        "title": "Amazon Aurora DSQLが常時オンラインのメジャーバージョンアップグレードをプレビュー",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/Amazon-Aurora-DSQL-previews-always-online-upgrade",
+        "summary": "Amazon Aurora DSQLが常時オンラインのメジャーバージョンアップグレードをプレビュー",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-Aurora-DSQL-previews-always-online-upgrade/thumbnail.png"
+      },
+      {
+        "id": "2026-12-09-Amazon-S3-Tables-now-support-CloudWatch-metrics-fo",
+        "title": "Amazon S3 Tables がテーブルレプリケーション向け CloudWatch メトリクスをサポート",
+        "date": "2026-12-09",
+        "year": 2026,
+        "month": 12,
+        "day": 9,
+        "path": "2026/12/09/Amazon-S3-Tables-now-support-CloudWatch-metrics-fo",
+        "summary": "Amazon S3 Tables がテーブルレプリケーション向け CloudWatch メトリクスをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/09/Amazon-S3-Tables-now-support-CloudWatch-metrics-fo/thumbnail.png"
+      },
       {
         "id": "2026-12-08-AWS-Free-Tier-adds-new-ways-to-earn-credits-with-A",
         "title": "AWS Free TierがAmplifyとDynamoDBでクレジット獲得の新方法を追加",
@@ -11496,7 +11540,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
       }
     ],
-    "totalPages": 5
+    "totalPages": 6
   },
   "metadata:2026/11": {
     "year": 2026,
