@@ -2,6 +2,17 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-11-Amazon-Aurora-DSQL-now-supports-point-in-time-reco",
+        "title": "Amazon Aurora DSQL がポイントインタイムリカバリをサポート",
+        "date": "2026-12-11",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "path": "2026/12/11/Amazon-Aurora-DSQL-now-supports-point-in-time-reco",
+        "summary": "Amazon Aurora DSQL がポイントインタイムリカバリをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/11/Amazon-Aurora-DSQL-now-supports-point-in-time-reco/thumbnail.png"
+      },
+      {
         "id": "2026-12-11-Amazon-CloudFront-VPC-origins-now-support-NLBs-wit",
         "title": "Amazon CloudFront VPCオリジンがTLSリスナー付きNLBをサポート",
         "date": "2026-12-11",
@@ -11013,8 +11024,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-11T04:00:41.924Z",
-    "totalCount": 1001
+    "updatedAt": "2026-12-11T20:31:25.216Z",
+    "totalCount": 1002
   },
   "metadata:months": [
     "2026/12",
@@ -11033,6 +11044,17 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-11-Amazon-Aurora-DSQL-now-supports-point-in-time-reco",
+        "title": "Amazon Aurora DSQL がポイントインタイムリカバリをサポート",
+        "date": "2026-12-11",
+        "year": 2026,
+        "month": 12,
+        "day": 11,
+        "path": "2026/12/11/Amazon-Aurora-DSQL-now-supports-point-in-time-reco",
+        "summary": "Amazon Aurora DSQL がポイントインタイムリカバリをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/11/Amazon-Aurora-DSQL-now-supports-point-in-time-reco/thumbnail.png"
+      },
       {
         "id": "2026-12-11-Amazon-CloudFront-VPC-origins-now-support-NLBs-wit",
         "title": "Amazon CloudFront VPCオリジンがTLSリスナー付きNLBをサポート",
