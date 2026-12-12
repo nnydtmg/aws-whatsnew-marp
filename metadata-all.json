@@ -2,6 +2,72 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-12-AWS-CloudFormation-now-supports-organization-wide",
+        "title": "AWS CloudFormationが組織全体でのプライベートタイプ共有をサポート",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/AWS-CloudFormation-now-supports-organization-wide",
+        "summary": "AWS CloudFormationが組織全体でのプライベートタイプ共有をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/AWS-CloudFormation-now-supports-organization-wide/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-AWS-IAM-extends-the-no-cost-unused-access-analyzer",
+        "title": "AWS IAMが無償の未使用アクセスアナライザーを全アカウントに拡大",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/AWS-IAM-extends-the-no-cost-unused-access-analyzer",
+        "summary": "AWS IAMが無償の未使用アクセスアナライザーを全アカウントに拡大",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/AWS-IAM-extends-the-no-cost-unused-access-analyzer/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-AWS-Network-Load-Balancer-now-supports-QUIC-Connec",
+        "title": "Network Load Balancer が QUIC Connection ID 暗号化をサポート",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/AWS-Network-Load-Balancer-now-supports-QUIC-Connec",
+        "summary": "Network Load Balancer が QUIC Connection ID 暗号化をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/AWS-Network-Load-Balancer-now-supports-QUIC-Connec/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-Amazon-Aurora-DSQL-now-supports-AWS-CloudFormation",
+        "title": "Amazon Aurora DSQLがCDCストリームのAWS CloudFormationに対応",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/Amazon-Aurora-DSQL-now-supports-AWS-CloudFormation",
+        "summary": "Amazon Aurora DSQLがCDCストリームのAWS CloudFormationに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/Amazon-Aurora-DSQL-now-supports-AWS-CloudFormation/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-Amazon-S3-Vectors-now-supports-server-access-loggi",
+        "title": "Amazon S3 Vectors がサーバーアクセスログに対応",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/Amazon-S3-Vectors-now-supports-server-access-loggi",
+        "summary": "Amazon S3 Vectors がサーバーアクセスログに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/Amazon-S3-Vectors-now-supports-server-access-loggi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-OpenAI-GPT-63-Astra-is-generally-available-on-Amaz",
+        "title": "OpenAI GPT-6.3 Astra が Amazon Bedrock で一般提供開始",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/OpenAI-GPT-63-Astra-is-generally-available-on-Amaz",
+        "summary": "OpenAI GPT 6.3 Astra が Amazon Bedrock で一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/OpenAI-GPT-63-Astra-is-generally-available-on-Amaz/thumbnail.png"
+      },
+      {
         "id": "2026-12-11-Amazon-Aurora-DSQL-now-supports-point-in-time-reco",
         "title": "Amazon Aurora DSQL がポイントインタイムリカバリをサポート",
         "date": "2026-12-11",
@@ -11024,8 +11090,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-11T20:31:25.216Z",
-    "totalCount": 1002
+    "updatedAt": "2026-12-12T10:50:47.523Z",
+    "totalCount": 1008
   },
   "metadata:months": [
     "2026/12",
@@ -11044,6 +11110,72 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-12-AWS-CloudFormation-now-supports-organization-wide",
+        "title": "AWS CloudFormationが組織全体でのプライベートタイプ共有をサポート",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/AWS-CloudFormation-now-supports-organization-wide",
+        "summary": "AWS CloudFormationが組織全体でのプライベートタイプ共有をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/AWS-CloudFormation-now-supports-organization-wide/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-AWS-IAM-extends-the-no-cost-unused-access-analyzer",
+        "title": "AWS IAMが無償の未使用アクセスアナライザーを全アカウントに拡大",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/AWS-IAM-extends-the-no-cost-unused-access-analyzer",
+        "summary": "AWS IAMが無償の未使用アクセスアナライザーを全アカウントに拡大",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/AWS-IAM-extends-the-no-cost-unused-access-analyzer/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-AWS-Network-Load-Balancer-now-supports-QUIC-Connec",
+        "title": "Network Load Balancer が QUIC Connection ID 暗号化をサポート",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/AWS-Network-Load-Balancer-now-supports-QUIC-Connec",
+        "summary": "Network Load Balancer が QUIC Connection ID 暗号化をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/AWS-Network-Load-Balancer-now-supports-QUIC-Connec/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-Amazon-Aurora-DSQL-now-supports-AWS-CloudFormation",
+        "title": "Amazon Aurora DSQLがCDCストリームのAWS CloudFormationに対応",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/Amazon-Aurora-DSQL-now-supports-AWS-CloudFormation",
+        "summary": "Amazon Aurora DSQLがCDCストリームのAWS CloudFormationに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/Amazon-Aurora-DSQL-now-supports-AWS-CloudFormation/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-Amazon-S3-Vectors-now-supports-server-access-loggi",
+        "title": "Amazon S3 Vectors がサーバーアクセスログに対応",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/Amazon-S3-Vectors-now-supports-server-access-loggi",
+        "summary": "Amazon S3 Vectors がサーバーアクセスログに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/Amazon-S3-Vectors-now-supports-server-access-loggi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-12-OpenAI-GPT-63-Astra-is-generally-available-on-Amaz",
+        "title": "OpenAI GPT-6.3 Astra が Amazon Bedrock で一般提供開始",
+        "date": "2026-12-12",
+        "year": 2026,
+        "month": 12,
+        "day": 12,
+        "path": "2026/12/12/OpenAI-GPT-63-Astra-is-generally-available-on-Amaz",
+        "summary": "OpenAI GPT 6.3 Astra が Amazon Bedrock で一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/12/OpenAI-GPT-63-Astra-is-generally-available-on-Amaz/thumbnail.png"
+      },
       {
         "id": "2026-12-11-Amazon-Aurora-DSQL-now-supports-point-in-time-reco",
         "title": "Amazon Aurora DSQL がポイントインタイムリカバリをサポート",
@@ -11672,7 +11804,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
       }
     ],
-    "totalPages": 6
+    "totalPages": 7
   },
   "metadata:2026/11": {
     "year": 2026,

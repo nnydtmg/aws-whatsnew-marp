@@ -6,6 +6,42 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-12-AWS-CloudFormation-now-supports-organization-wide</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-12-AWS-IAM-extends-the-no-cost-unused-access-analyzer</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-12-AWS-Network-Load-Balancer-now-supports-QUIC-Connec</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-12-Amazon-Aurora-DSQL-now-supports-AWS-CloudFormation</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-12-Amazon-S3-Vectors-now-supports-server-access-loggi</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-12-OpenAI-GPT-63-Astra-is-generally-available-on-Amaz</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-11-Amazon-Aurora-DSQL-now-supports-point-in-time-reco</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>never</changefreq>
