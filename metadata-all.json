@@ -2,6 +2,83 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-15-AWS-Network-Firewall-now-detects-Agentic-Offensive",
+        "title": "AWS Network Firewall が Agentic Offensive Frameworks を検知",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Network-Firewall-now-detects-Agentic-Offensive",
+        "summary": "AWS Network Firewall が Agentic Offensive Frameworks を検知",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Network-Firewall-now-detects-Agentic-Offensive/thumbnail.png"
+      },
+      {
+        "id": "2026-12-15-AWS-Quick-expands-Generate-Analysis-to-edit-existi",
+        "title": "AWS QuickのGenerate Analysisが自然言語で既存分析の編集に対応",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Quick-expands-Generate-Analysis-to-edit-existi",
+        "summary": "AWS QuickのGenerate Analysisが自然言語で既存分析の編集に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Quick-expands-Generate-Analysis-to-edit-existi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-AWS-CodeBuild-now-supports-Lambda-MicroVM-compute",
+        "title": "AWS CodeBuildでLambda MicroVMコンピュートが利用可能に",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/AWS-CodeBuild-now-supports-Lambda-MicroVM-compute",
+        "summary": "AWS CodeBuildでLambda MicroVMコンピュートが利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/AWS-CodeBuild-now-supports-Lambda-MicroVM-compute/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-AWS-Ops-Agent-for-FinOps-preview-Analyze-costs-acr",
+        "title": "AWS Ops Agent for FinOps が組織全体のコスト分析と自然言語質問に対応",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/AWS-Ops-Agent-for-FinOps-preview-Analyze-costs-acr",
+        "summary": "AWS Ops Agent for FinOps が組織全体のコスト分析と自然言語質問に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/AWS-Ops-Agent-for-FinOps-preview-Analyze-costs-acr/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-AWS-announces-general-availability-of-Policy-Based",
+        "title": "AWS Transit Gatewayでポリシーベースルーティングが一般提供開始",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/AWS-announces-general-availability-of-Policy-Based",
+        "summary": "AWS Transit Gatewayでポリシーベースルーティングが一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/AWS-announces-general-availability-of-Policy-Based/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-Amazon-DynamoDB-global-tables-with-multi-Region-st",
+        "title": "Amazon DynamoDB MRSCグローバルテーブルがデータ付き単一リージョンテーブルの変換に対応",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/Amazon-DynamoDB-global-tables-with-multi-Region-st",
+        "summary": "Amazon DynamoDB MRSCグローバルテーブルがデータ付き単一リージョンテーブルの変換に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/Amazon-DynamoDB-global-tables-with-multi-Region-st/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-The-AWS-assistant-now-provides-general-guidance-to",
+        "title": "AWS assistant が IAM 権限なしのコンソールユーザーにも一般ガイダンスを提供",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/The-AWS-assistant-now-provides-general-guidance-to",
+        "summary": "AWS assistant が IAM 権限なしのコンソールユーザーにも一般ガイダンスを提供",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/The-AWS-assistant-now-provides-general-guidance-to/thumbnail.png"
+      },
+      {
         "id": "2026-12-12-AWS-CloudFormation-now-supports-organization-wide",
         "title": "AWS CloudFormationが組織全体でのプライベートタイプ共有をサポート",
         "date": "2026-12-12",
@@ -11090,8 +11167,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-14T06:51:55.089Z",
-    "totalCount": 1008
+    "updatedAt": "2026-12-15T02:59:10.032Z",
+    "totalCount": 1015
   },
   "metadata:months": [
     "2026/12",
@@ -11110,6 +11187,83 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-15-AWS-Network-Firewall-now-detects-Agentic-Offensive",
+        "title": "AWS Network Firewall が Agentic Offensive Frameworks を検知",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Network-Firewall-now-detects-Agentic-Offensive",
+        "summary": "AWS Network Firewall が Agentic Offensive Frameworks を検知",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Network-Firewall-now-detects-Agentic-Offensive/thumbnail.png"
+      },
+      {
+        "id": "2026-12-15-AWS-Quick-expands-Generate-Analysis-to-edit-existi",
+        "title": "AWS QuickのGenerate Analysisが自然言語で既存分析の編集に対応",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Quick-expands-Generate-Analysis-to-edit-existi",
+        "summary": "AWS QuickのGenerate Analysisが自然言語で既存分析の編集に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Quick-expands-Generate-Analysis-to-edit-existi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-AWS-CodeBuild-now-supports-Lambda-MicroVM-compute",
+        "title": "AWS CodeBuildでLambda MicroVMコンピュートが利用可能に",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/AWS-CodeBuild-now-supports-Lambda-MicroVM-compute",
+        "summary": "AWS CodeBuildでLambda MicroVMコンピュートが利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/AWS-CodeBuild-now-supports-Lambda-MicroVM-compute/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-AWS-Ops-Agent-for-FinOps-preview-Analyze-costs-acr",
+        "title": "AWS Ops Agent for FinOps が組織全体のコスト分析と自然言語質問に対応",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/AWS-Ops-Agent-for-FinOps-preview-Analyze-costs-acr",
+        "summary": "AWS Ops Agent for FinOps が組織全体のコスト分析と自然言語質問に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/AWS-Ops-Agent-for-FinOps-preview-Analyze-costs-acr/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-AWS-announces-general-availability-of-Policy-Based",
+        "title": "AWS Transit Gatewayでポリシーベースルーティングが一般提供開始",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/AWS-announces-general-availability-of-Policy-Based",
+        "summary": "AWS Transit Gatewayでポリシーベースルーティングが一般提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/AWS-announces-general-availability-of-Policy-Based/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-Amazon-DynamoDB-global-tables-with-multi-Region-st",
+        "title": "Amazon DynamoDB MRSCグローバルテーブルがデータ付き単一リージョンテーブルの変換に対応",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/Amazon-DynamoDB-global-tables-with-multi-Region-st",
+        "summary": "Amazon DynamoDB MRSCグローバルテーブルがデータ付き単一リージョンテーブルの変換に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/Amazon-DynamoDB-global-tables-with-multi-Region-st/thumbnail.png"
+      },
+      {
+        "id": "2026-12-14-The-AWS-assistant-now-provides-general-guidance-to",
+        "title": "AWS assistant が IAM 権限なしのコンソールユーザーにも一般ガイダンスを提供",
+        "date": "2026-12-14",
+        "year": 2026,
+        "month": 12,
+        "day": 14,
+        "path": "2026/12/14/The-AWS-assistant-now-provides-general-guidance-to",
+        "summary": "AWS assistant が IAM 権限なしのコンソールユーザーにも一般ガイダンスを提供",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/14/The-AWS-assistant-now-provides-general-guidance-to/thumbnail.png"
+      },
       {
         "id": "2026-12-12-AWS-CloudFormation-now-supports-organization-wide",
         "title": "AWS CloudFormationが組織全体でのプライベートタイプ共有をサポート",
