@@ -2,6 +2,72 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-16-AWS-Network-Firewall-adds-logical-operators-for-co",
+        "title": "AWS Network Firewallがコンテナ属性フィルターに論理演算子を追加",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-Network-Firewall-adds-logical-operators-for-co",
+        "summary": "AWS Network Firewallがコンテナ属性フィルターに論理演算子を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Network-Firewall-adds-logical-operators-for-co/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-AWS-Service-Availability-Updates",
+        "title": "AWSが複数サービスのサンセットとサポート終了を発表",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-Service-Availability-Updates",
+        "summary": "AWSが複数サービスのサンセットとサポート終了を発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Service-Availability-Updates/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-Amazon-FSx-for-Lustre-improves-observability-of-au",
+        "title": "Amazon FSx for Lustre が自動エクスポート/インポート向け CloudWatch メトリクスを追加",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/Amazon-FSx-for-Lustre-improves-observability-of-au",
+        "summary": "Amazon FSx for Lustre が自動エクスポート/インポート向け CloudWatch メトリクスを追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/Amazon-FSx-for-Lustre-improves-observability-of-au/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-Amazon-SES-Mail-Manager-now-logs-SMTP-relay-reject",
+        "title": "Amazon SES Mail ManagerがSMTPリレー拒否のログ記録に対応",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/Amazon-SES-Mail-Manager-now-logs-SMTP-relay-reject",
+        "summary": "Amazon SES Mail ManagerがSMTPリレー拒否のログ記録に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/Amazon-SES-Mail-Manager-now-logs-SMTP-relay-reject/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-Amazon-VPC-Flow-Logs-adds-support-for-AWS-Transit",
+        "title": "Amazon VPC Flow LogsがTransit Gateway NAT・ルーティングポリシーに対応",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/Amazon-VPC-Flow-Logs-adds-support-for-AWS-Transit",
+        "summary": "Amazon VPC Flow LogsがTransit Gateway NAT・ルーティングポリシーに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/Amazon-VPC-Flow-Logs-adds-support-for-AWS-Transit/thumbnail.png"
+      },
+      {
+        "id": "2026-12-15-AWS-Cost-Categories-now-supports-Amazon-Bedrock-pr",
+        "title": "AWS Cost Categories が Amazon Bedrock の製品属性に対応",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Cost-Categories-now-supports-Amazon-Bedrock-pr",
+        "summary": "AWS Cost Categories が Amazon Bedrock の製品属性に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Cost-Categories-now-supports-Amazon-Bedrock-pr/thumbnail.png"
+      },
+      {
         "id": "2026-12-15-AWS-Network-Firewall-now-detects-Agentic-Offensive",
         "title": "AWS Network Firewall が Agentic Offensive Frameworks を検知",
         "date": "2026-12-15",
@@ -13,6 +79,17 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Network-Firewall-now-detects-Agentic-Offensive/thumbnail.png"
       },
       {
+        "id": "2026-12-15-AWS-Quick-adds-BI-migration-skill-for-Tableau-and",
+        "title": "AWS QuickがTableauとPower BI向けBI移行スキルを追加",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Quick-adds-BI-migration-skill-for-Tableau-and",
+        "summary": "AWS QuickがTableauとPower BI向けBI移行スキルを追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Quick-adds-BI-migration-skill-for-Tableau-and/thumbnail.png"
+      },
+      {
         "id": "2026-12-15-AWS-Quick-expands-Generate-Analysis-to-edit-existi",
         "title": "AWS QuickのGenerate Analysisが自然言語で既存分析の編集に対応",
         "date": "2026-12-15",
@@ -22,6 +99,28 @@
         "path": "2026/12/15/AWS-Quick-expands-Generate-Analysis-to-edit-existi",
         "summary": "AWS QuickのGenerate Analysisが自然言語で既存分析の編集に対応",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Quick-expands-Generate-Analysis-to-edit-existi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-15-AWS-Resilience-Hub-adds-three-new-capabilities",
+        "title": "AWS Resilience Hubがカスタムテストテンプレートなど3つの新機能を追加",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Resilience-Hub-adds-three-new-capabilities",
+        "summary": "AWS Resilience Hubがカスタムテストテンプレートなど3つの新機能を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Resilience-Hub-adds-three-new-capabilities/thumbnail.png"
+      },
+      {
+        "id": "2026-12-15-Amazon-EKS-now-publishes-cluster-lifecycle-events",
+        "title": "Amazon EKSがクラスターライフサイクルイベントをAmazon EventBridgeへ公開",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/Amazon-EKS-now-publishes-cluster-lifecycle-events",
+        "summary": "Amazon EKSがクラスターライフサイクルイベントをAmazon EventBridgeへ公開",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/Amazon-EKS-now-publishes-cluster-lifecycle-events/thumbnail.png"
       },
       {
         "id": "2026-12-14-AWS-CodeBuild-now-supports-Lambda-MicroVM-compute",
@@ -11167,8 +11266,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-15T22:34:14.336Z",
-    "totalCount": 1015
+    "updatedAt": "2026-12-16T10:01:30.840Z",
+    "totalCount": 1024
   },
   "metadata:months": [
     "2026/12",
@@ -11188,6 +11287,72 @@
     "month": 12,
     "articles": [
       {
+        "id": "2026-12-16-AWS-Network-Firewall-adds-logical-operators-for-co",
+        "title": "AWS Network Firewallがコンテナ属性フィルターに論理演算子を追加",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-Network-Firewall-adds-logical-operators-for-co",
+        "summary": "AWS Network Firewallがコンテナ属性フィルターに論理演算子を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Network-Firewall-adds-logical-operators-for-co/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-AWS-Service-Availability-Updates",
+        "title": "AWSが複数サービスのサンセットとサポート終了を発表",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-Service-Availability-Updates",
+        "summary": "AWSが複数サービスのサンセットとサポート終了を発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Service-Availability-Updates/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-Amazon-FSx-for-Lustre-improves-observability-of-au",
+        "title": "Amazon FSx for Lustre が自動エクスポート/インポート向け CloudWatch メトリクスを追加",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/Amazon-FSx-for-Lustre-improves-observability-of-au",
+        "summary": "Amazon FSx for Lustre が自動エクスポート/インポート向け CloudWatch メトリクスを追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/Amazon-FSx-for-Lustre-improves-observability-of-au/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-Amazon-SES-Mail-Manager-now-logs-SMTP-relay-reject",
+        "title": "Amazon SES Mail ManagerがSMTPリレー拒否のログ記録に対応",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/Amazon-SES-Mail-Manager-now-logs-SMTP-relay-reject",
+        "summary": "Amazon SES Mail ManagerがSMTPリレー拒否のログ記録に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/Amazon-SES-Mail-Manager-now-logs-SMTP-relay-reject/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-Amazon-VPC-Flow-Logs-adds-support-for-AWS-Transit",
+        "title": "Amazon VPC Flow LogsがTransit Gateway NAT・ルーティングポリシーに対応",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/Amazon-VPC-Flow-Logs-adds-support-for-AWS-Transit",
+        "summary": "Amazon VPC Flow LogsがTransit Gateway NAT・ルーティングポリシーに対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/Amazon-VPC-Flow-Logs-adds-support-for-AWS-Transit/thumbnail.png"
+      },
+      {
+        "id": "2026-12-15-AWS-Cost-Categories-now-supports-Amazon-Bedrock-pr",
+        "title": "AWS Cost Categories が Amazon Bedrock の製品属性に対応",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Cost-Categories-now-supports-Amazon-Bedrock-pr",
+        "summary": "AWS Cost Categories が Amazon Bedrock の製品属性に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Cost-Categories-now-supports-Amazon-Bedrock-pr/thumbnail.png"
+      },
+      {
         "id": "2026-12-15-AWS-Network-Firewall-now-detects-Agentic-Offensive",
         "title": "AWS Network Firewall が Agentic Offensive Frameworks を検知",
         "date": "2026-12-15",
@@ -11199,6 +11364,17 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Network-Firewall-now-detects-Agentic-Offensive/thumbnail.png"
       },
       {
+        "id": "2026-12-15-AWS-Quick-adds-BI-migration-skill-for-Tableau-and",
+        "title": "AWS QuickがTableauとPower BI向けBI移行スキルを追加",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Quick-adds-BI-migration-skill-for-Tableau-and",
+        "summary": "AWS QuickがTableauとPower BI向けBI移行スキルを追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Quick-adds-BI-migration-skill-for-Tableau-and/thumbnail.png"
+      },
+      {
         "id": "2026-12-15-AWS-Quick-expands-Generate-Analysis-to-edit-existi",
         "title": "AWS QuickのGenerate Analysisが自然言語で既存分析の編集に対応",
         "date": "2026-12-15",
@@ -11208,6 +11384,28 @@
         "path": "2026/12/15/AWS-Quick-expands-Generate-Analysis-to-edit-existi",
         "summary": "AWS QuickのGenerate Analysisが自然言語で既存分析の編集に対応",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Quick-expands-Generate-Analysis-to-edit-existi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-15-AWS-Resilience-Hub-adds-three-new-capabilities",
+        "title": "AWS Resilience Hubがカスタムテストテンプレートなど3つの新機能を追加",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/AWS-Resilience-Hub-adds-three-new-capabilities",
+        "summary": "AWS Resilience Hubがカスタムテストテンプレートなど3つの新機能を追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/AWS-Resilience-Hub-adds-three-new-capabilities/thumbnail.png"
+      },
+      {
+        "id": "2026-12-15-Amazon-EKS-now-publishes-cluster-lifecycle-events",
+        "title": "Amazon EKSがクラスターライフサイクルイベントをAmazon EventBridgeへ公開",
+        "date": "2026-12-15",
+        "year": 2026,
+        "month": 12,
+        "day": 15,
+        "path": "2026/12/15/Amazon-EKS-now-publishes-cluster-lifecycle-events",
+        "summary": "Amazon EKSがクラスターライフサイクルイベントをAmazon EventBridgeへ公開",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/15/Amazon-EKS-now-publishes-cluster-lifecycle-events/thumbnail.png"
       },
       {
         "id": "2026-12-14-AWS-CodeBuild-now-supports-Lambda-MicroVM-compute",
@@ -11958,7 +12156,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
       }
     ],
-    "totalPages": 7
+    "totalPages": 8
   },
   "metadata:2026/11": {
     "year": 2026,

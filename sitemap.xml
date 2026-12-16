@@ -6,13 +6,67 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-16-AWS-Network-Firewall-adds-logical-operators-for-co</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-16-AWS-Service-Availability-Updates</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-16-Amazon-FSx-for-Lustre-improves-observability-of-au</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-16-Amazon-SES-Mail-Manager-now-logs-SMTP-relay-reject</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-16-Amazon-VPC-Flow-Logs-adds-support-for-AWS-Transit</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-15-AWS-Cost-Categories-now-supports-Amazon-Bedrock-pr</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-15-AWS-Network-Firewall-now-detects-Agentic-Offensive</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>never</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-15-AWS-Quick-adds-BI-migration-skill-for-Tableau-and</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-15-AWS-Quick-expands-Generate-Analysis-to-edit-existi</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-15-AWS-Resilience-Hub-adds-three-new-capabilities</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-15-Amazon-EKS-now-publishes-cluster-lifecycle-events</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>never</changefreq>
     <priority>0.8</priority>
