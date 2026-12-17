@@ -2,6 +2,28 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-17-AWS-Identity-and-Access-Management-launches-Cross",
+        "title": "AWS IAM が Cross Organization Delegation and Access を発表",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/AWS-Identity-and-Access-Management-launches-Cross",
+        "summary": "AWS IAM が Cross Organization Delegation and Access を発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-Identity-and-Access-Management-launches-Cross/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Amazon-Aurora-DSQL-now-supports-savepoints",
+        "title": "Amazon Aurora DSQL がセーブポイントをサポート",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Amazon-Aurora-DSQL-now-supports-savepoints",
+        "summary": "Amazon Aurora DSQL がセーブポイントをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-Aurora-DSQL-now-supports-savepoints/thumbnail.png"
+      },
+      {
         "id": "2026-12-16-AWS-IAM-Identity-Center-now-supports-multiple-exte",
         "title": "AWS IAM Identity Center が複数の外部 ID プロバイダー接続をサポート",
         "date": "2026-12-16",
@@ -11310,8 +11332,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-17T01:39:39.974Z",
-    "totalCount": 1028
+    "updatedAt": "2026-12-17T07:54:00.425Z",
+    "totalCount": 1030
   },
   "metadata:months": [
     "2026/12",
@@ -11330,6 +11352,28 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-17-AWS-Identity-and-Access-Management-launches-Cross",
+        "title": "AWS IAM が Cross Organization Delegation and Access を発表",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/AWS-Identity-and-Access-Management-launches-Cross",
+        "summary": "AWS IAM が Cross Organization Delegation and Access を発表",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-Identity-and-Access-Management-launches-Cross/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Amazon-Aurora-DSQL-now-supports-savepoints",
+        "title": "Amazon Aurora DSQL がセーブポイントをサポート",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Amazon-Aurora-DSQL-now-supports-savepoints",
+        "summary": "Amazon Aurora DSQL がセーブポイントをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-Aurora-DSQL-now-supports-savepoints/thumbnail.png"
+      },
       {
         "id": "2026-12-16-AWS-IAM-Identity-Center-now-supports-multiple-exte",
         "title": "AWS IAM Identity Center が複数の外部 ID プロバイダー接続をサポート",
