@@ -2,6 +2,17 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-16-AWS-IAM-Identity-Center-now-supports-multiple-exte",
+        "title": "AWS IAM Identity Center が複数の外部 ID プロバイダー接続をサポート",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-IAM-Identity-Center-now-supports-multiple-exte",
+        "summary": "AWS IAM Identity Center が複数の外部 ID プロバイダー接続をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-IAM-Identity-Center-now-supports-multiple-exte/thumbnail.png"
+      },
+      {
         "id": "2026-12-16-AWS-Network-Firewall-adds-logical-operators-for-co",
         "title": "AWS Network Firewallがコンテナ属性フィルターに論理演算子を追加",
         "date": "2026-12-16",
@@ -13,6 +24,28 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Network-Firewall-adds-logical-operators-for-co/thumbnail.png"
       },
       {
+        "id": "2026-12-16-AWS-Quick-extends-trusted-identity-propagation-to",
+        "title": "AWS QuickがIAMフェデレーションユーザー向けにTrusted Identity Propagationを拡張",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-Quick-extends-trusted-identity-propagation-to",
+        "summary": "AWS QuickがIAMフェデレーションユーザー向けにTrusted Identity Propagationを拡張",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Quick-extends-trusted-identity-propagation-to/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-AWS-Security-Hub-now-includes-core-capabilities-at",
+        "title": "AWS Security Hubのコア機能が追加料金なしで利用可能に",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-Security-Hub-now-includes-core-capabilities-at",
+        "summary": "AWS Security Hubのコア機能が追加料金なしで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Security-Hub-now-includes-core-capabilities-at/thumbnail.png"
+      },
+      {
         "id": "2026-12-16-AWS-Service-Availability-Updates",
         "title": "AWSが複数サービスのサンセットとサポート終了を発表",
         "date": "2026-12-16",
@@ -22,6 +55,17 @@
         "path": "2026/12/16/AWS-Service-Availability-Updates",
         "summary": "AWSが複数サービスのサンセットとサポート終了を発表",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Service-Availability-Updates/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-Amazon-Connect-Customer-makes-it-easier-to-authent",
+        "title": "Amazon Connect Customerがagentic CXデザイナーでOAuth認証を容易に",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/Amazon-Connect-Customer-makes-it-easier-to-authent",
+        "summary": "Amazon Connect Customerがagentic CXデザイナーでOAuth認証を容易に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/Amazon-Connect-Customer-makes-it-easier-to-authent/thumbnail.png"
       },
       {
         "id": "2026-12-16-Amazon-FSx-for-Lustre-improves-observability-of-au",
@@ -11266,8 +11310,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-16T20:05:38.211Z",
-    "totalCount": 1024
+    "updatedAt": "2026-12-17T01:39:39.974Z",
+    "totalCount": 1028
   },
   "metadata:months": [
     "2026/12",
@@ -11287,6 +11331,17 @@
     "month": 12,
     "articles": [
       {
+        "id": "2026-12-16-AWS-IAM-Identity-Center-now-supports-multiple-exte",
+        "title": "AWS IAM Identity Center が複数の外部 ID プロバイダー接続をサポート",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-IAM-Identity-Center-now-supports-multiple-exte",
+        "summary": "AWS IAM Identity Center が複数の外部 ID プロバイダー接続をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-IAM-Identity-Center-now-supports-multiple-exte/thumbnail.png"
+      },
+      {
         "id": "2026-12-16-AWS-Network-Firewall-adds-logical-operators-for-co",
         "title": "AWS Network Firewallがコンテナ属性フィルターに論理演算子を追加",
         "date": "2026-12-16",
@@ -11298,6 +11353,28 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Network-Firewall-adds-logical-operators-for-co/thumbnail.png"
       },
       {
+        "id": "2026-12-16-AWS-Quick-extends-trusted-identity-propagation-to",
+        "title": "AWS QuickがIAMフェデレーションユーザー向けにTrusted Identity Propagationを拡張",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-Quick-extends-trusted-identity-propagation-to",
+        "summary": "AWS QuickがIAMフェデレーションユーザー向けにTrusted Identity Propagationを拡張",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Quick-extends-trusted-identity-propagation-to/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-AWS-Security-Hub-now-includes-core-capabilities-at",
+        "title": "AWS Security Hubのコア機能が追加料金なしで利用可能に",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/AWS-Security-Hub-now-includes-core-capabilities-at",
+        "summary": "AWS Security Hubのコア機能が追加料金なしで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Security-Hub-now-includes-core-capabilities-at/thumbnail.png"
+      },
+      {
         "id": "2026-12-16-AWS-Service-Availability-Updates",
         "title": "AWSが複数サービスのサンセットとサポート終了を発表",
         "date": "2026-12-16",
@@ -11307,6 +11384,17 @@
         "path": "2026/12/16/AWS-Service-Availability-Updates",
         "summary": "AWSが複数サービスのサンセットとサポート終了を発表",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/AWS-Service-Availability-Updates/thumbnail.png"
+      },
+      {
+        "id": "2026-12-16-Amazon-Connect-Customer-makes-it-easier-to-authent",
+        "title": "Amazon Connect Customerがagentic CXデザイナーでOAuth認証を容易に",
+        "date": "2026-12-16",
+        "year": 2026,
+        "month": 12,
+        "day": 16,
+        "path": "2026/12/16/Amazon-Connect-Customer-makes-it-easier-to-authent",
+        "summary": "Amazon Connect Customerがagentic CXデザイナーでOAuth認証を容易に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/16/Amazon-Connect-Customer-makes-it-easier-to-authent/thumbnail.png"
       },
       {
         "id": "2026-12-16-Amazon-FSx-for-Lustre-improves-observability-of-au",
@@ -12156,7 +12244,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
       }
     ],
-    "totalPages": 8
+    "totalPages": 9
   },
   "metadata:2026/11": {
     "year": 2026,
