@@ -2,6 +2,72 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-18-AWS-CloudFormation-introduces-stack-alias-to-simpl",
+        "title": "AWS CloudFormationがスタックエイリアスを導入しスタック名の変更を簡素化",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/AWS-CloudFormation-introduces-stack-alias-to-simpl",
+        "summary": "AWS CloudFormationがスタックエイリアスを導入しスタック名の変更を簡素化",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/AWS-CloudFormation-introduces-stack-alias-to-simpl/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-AWS-Lambda-durable-functions-now-supports-stopping",
+        "title": "AWS Lambda durable functions で複数実行の一括停止が可能に",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/AWS-Lambda-durable-functions-now-supports-stopping",
+        "summary": "AWS Lambda durable functions で複数実行の一括停止が可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/AWS-Lambda-durable-functions-now-supports-stopping/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-AWS-WAF-introduces-granular-IP-category-labels-for",
+        "title": "AWS WAFが匿名化ソース向けの詳細なIPカテゴリラベルを導入",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/AWS-WAF-introduces-granular-IP-category-labels-for",
+        "summary": "AWS WAFが匿名化ソース向けの詳細なIPカテゴリラベルを導入",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/AWS-WAF-introduces-granular-IP-category-labels-for/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-Amazon-CloudWatch-now-supports-AWS-Config-configur",
+        "title": "Amazon CloudWatchがAWS Config構成アイテムの取り込みをサポート",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/Amazon-CloudWatch-now-supports-AWS-Config-configur",
+        "summary": "Amazon CloudWatchがAWS Config構成アイテムの取り込みをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/Amazon-CloudWatch-now-supports-AWS-Config-configur/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-Amazon-S3-server-access-logs-now-support-field-sel",
+        "title": "Amazon S3サーバーアクセスログがAmazon CloudWatch経由のフィールド選択に対応",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/Amazon-S3-server-access-logs-now-support-field-sel",
+        "summary": "Amazon S3サーバーアクセスログがAmazon CloudWatch経由のフィールド選択に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/Amazon-S3-server-access-logs-now-support-field-sel/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-Amazon-SES-now-supports-automatic-domain-verificat",
+        "title": "Amazon SESがDomain Connectによる自動ドメイン検証をサポート",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/Amazon-SES-now-supports-automatic-domain-verificat",
+        "summary": "Amazon SESがDomain Connectによる自動ドメイン検証をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/Amazon-SES-now-supports-automatic-domain-verificat/thumbnail.png"
+      },
+      {
         "id": "2026-12-17-AWS-Identity-and-Access-Management-launches-Cross",
         "title": "AWS IAM が Cross Organization Delegation and Access を発表",
         "date": "2026-12-17",
@@ -11409,8 +11475,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-18T20:53:17.374Z",
-    "totalCount": 1037
+    "updatedAt": "2026-12-18T23:59:33.975Z",
+    "totalCount": 1043
   },
   "metadata:months": [
     "2026/12",
@@ -11429,6 +11495,72 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-18-AWS-CloudFormation-introduces-stack-alias-to-simpl",
+        "title": "AWS CloudFormationがスタックエイリアスを導入しスタック名の変更を簡素化",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/AWS-CloudFormation-introduces-stack-alias-to-simpl",
+        "summary": "AWS CloudFormationがスタックエイリアスを導入しスタック名の変更を簡素化",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/AWS-CloudFormation-introduces-stack-alias-to-simpl/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-AWS-Lambda-durable-functions-now-supports-stopping",
+        "title": "AWS Lambda durable functions で複数実行の一括停止が可能に",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/AWS-Lambda-durable-functions-now-supports-stopping",
+        "summary": "AWS Lambda durable functions で複数実行の一括停止が可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/AWS-Lambda-durable-functions-now-supports-stopping/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-AWS-WAF-introduces-granular-IP-category-labels-for",
+        "title": "AWS WAFが匿名化ソース向けの詳細なIPカテゴリラベルを導入",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/AWS-WAF-introduces-granular-IP-category-labels-for",
+        "summary": "AWS WAFが匿名化ソース向けの詳細なIPカテゴリラベルを導入",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/AWS-WAF-introduces-granular-IP-category-labels-for/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-Amazon-CloudWatch-now-supports-AWS-Config-configur",
+        "title": "Amazon CloudWatchがAWS Config構成アイテムの取り込みをサポート",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/Amazon-CloudWatch-now-supports-AWS-Config-configur",
+        "summary": "Amazon CloudWatchがAWS Config構成アイテムの取り込みをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/Amazon-CloudWatch-now-supports-AWS-Config-configur/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-Amazon-S3-server-access-logs-now-support-field-sel",
+        "title": "Amazon S3サーバーアクセスログがAmazon CloudWatch経由のフィールド選択に対応",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/Amazon-S3-server-access-logs-now-support-field-sel",
+        "summary": "Amazon S3サーバーアクセスログがAmazon CloudWatch経由のフィールド選択に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/Amazon-S3-server-access-logs-now-support-field-sel/thumbnail.png"
+      },
+      {
+        "id": "2026-12-18-Amazon-SES-now-supports-automatic-domain-verificat",
+        "title": "Amazon SESがDomain Connectによる自動ドメイン検証をサポート",
+        "date": "2026-12-18",
+        "year": 2026,
+        "month": 12,
+        "day": 18,
+        "path": "2026/12/18/Amazon-SES-now-supports-automatic-domain-verificat",
+        "summary": "Amazon SESがDomain Connectによる自動ドメイン検証をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/18/Amazon-SES-now-supports-automatic-domain-verificat/thumbnail.png"
+      },
       {
         "id": "2026-12-17-AWS-Identity-and-Access-Management-launches-Cross",
         "title": "AWS IAM が Cross Organization Delegation and Access を発表",

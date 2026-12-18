@@ -6,6 +6,42 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-18-AWS-CloudFormation-introduces-stack-alias-to-simpl</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-18-AWS-Lambda-durable-functions-now-supports-stopping</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-18-AWS-WAF-introduces-granular-IP-category-labels-for</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-18-Amazon-CloudWatch-now-supports-AWS-Config-configur</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-18-Amazon-S3-server-access-logs-now-support-field-sel</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-18-Amazon-SES-now-supports-automatic-domain-verificat</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-17-AWS-Identity-and-Access-Management-launches-Cross</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>never</changefreq>
