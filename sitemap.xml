@@ -12,7 +12,49 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-17-AWS-Lambda-now-supports-layers-with-tag-based-acce</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-17-AWS-WAF-now-detects-Agentic-Offensive-Framework-in</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-17-AWS-announces-Payment-Threshold-to-help-customers</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-17-Amazon-Aurora-DSQL-now-supports-savepoints</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-17-Amazon-CloudWatch-Logs-subscription-filters-now-su</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-17-Amazon-SES-introduces-a-health-page-in-Virtual-Del</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-17-Amazon-SES-now-helps-identify-auto-replies-in-even</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-17-Announcing-database-cluster-groups-for-Amazon-Auro</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>never</changefreq>
     <priority>0.8</priority>

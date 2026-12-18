@@ -13,6 +13,39 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-Identity-and-Access-Management-launches-Cross/thumbnail.png"
       },
       {
+        "id": "2026-12-17-AWS-Lambda-now-supports-layers-with-tag-based-acce",
+        "title": "AWS LambdaがレイヤーのリソースタグとABACを全バージョンでサポート",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/AWS-Lambda-now-supports-layers-with-tag-based-acce",
+        "summary": "AWS LambdaがレイヤーのリソースタグとABACを全バージョンでサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-Lambda-now-supports-layers-with-tag-based-acce/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-AWS-WAF-now-detects-Agentic-Offensive-Framework-in",
+        "title": "AWS WAFがAgentic Offensive Frameworkのインフラを検出可能に",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/AWS-WAF-now-detects-Agentic-Offensive-Framework-in",
+        "summary": "AWS WAFがAgentic Offensive Frameworkのインフラを検出可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-WAF-now-detects-Agentic-Offensive-Framework-in/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-AWS-announces-Payment-Threshold-to-help-customers",
+        "title": "AWSがPayment Thresholdを発表、予期しない請求の事前把握が可能に",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/AWS-announces-Payment-Threshold-to-help-customers",
+        "summary": "AWSがPayment Thresholdを発表、予期しない請求の事前把握が可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-announces-Payment-Threshold-to-help-customers/thumbnail.png"
+      },
+      {
         "id": "2026-12-17-Amazon-Aurora-DSQL-now-supports-savepoints",
         "title": "Amazon Aurora DSQL がセーブポイントをサポート",
         "date": "2026-12-17",
@@ -22,6 +55,50 @@
         "path": "2026/12/17/Amazon-Aurora-DSQL-now-supports-savepoints",
         "summary": "Amazon Aurora DSQL がセーブポイントをサポート",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-Aurora-DSQL-now-supports-savepoints/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Amazon-CloudWatch-Logs-subscription-filters-now-su",
+        "title": "Amazon CloudWatch LogsのサブスクリプションフィルターがOTLP配信に対応",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Amazon-CloudWatch-Logs-subscription-filters-now-su",
+        "summary": "Amazon CloudWatch LogsのサブスクリプションフィルターがOTLP配信に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-CloudWatch-Logs-subscription-filters-now-su/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Amazon-SES-introduces-a-health-page-in-Virtual-Del",
+        "title": "Amazon SES が Virtual Deliverability Manager にヘルスページを追加",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Amazon-SES-introduces-a-health-page-in-Virtual-Del",
+        "summary": "Amazon SES が Virtual Deliverability Manager にヘルスページを追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-SES-introduces-a-health-page-in-Virtual-Del/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Amazon-SES-now-helps-identify-auto-replies-in-even",
+        "title": "Amazon SESがイベント通知で自動返信を識別するAutoReplyを追加",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Amazon-SES-now-helps-identify-auto-replies-in-even",
+        "summary": "Amazon SESがイベント通知で自動返信を識別するAutoReplyを追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-SES-now-helps-identify-auto-replies-in-even/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Announcing-database-cluster-groups-for-Amazon-Auro",
+        "title": "Amazon Aurora PostgreSQLでデータベースクラスターグループがプレビュー提供開始",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Announcing-database-cluster-groups-for-Amazon-Auro",
+        "summary": "Amazon Aurora PostgreSQLでデータベースクラスターグループがプレビュー提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Announcing-database-cluster-groups-for-Amazon-Auro/thumbnail.png"
       },
       {
         "id": "2026-12-16-AWS-IAM-Identity-Center-now-supports-multiple-exte",
@@ -11332,8 +11409,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-17T19:28:18.300Z",
-    "totalCount": 1030
+    "updatedAt": "2026-12-18T03:03:07.473Z",
+    "totalCount": 1037
   },
   "metadata:months": [
     "2026/12",
@@ -11364,6 +11441,39 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-Identity-and-Access-Management-launches-Cross/thumbnail.png"
       },
       {
+        "id": "2026-12-17-AWS-Lambda-now-supports-layers-with-tag-based-acce",
+        "title": "AWS LambdaがレイヤーのリソースタグとABACを全バージョンでサポート",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/AWS-Lambda-now-supports-layers-with-tag-based-acce",
+        "summary": "AWS LambdaがレイヤーのリソースタグとABACを全バージョンでサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-Lambda-now-supports-layers-with-tag-based-acce/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-AWS-WAF-now-detects-Agentic-Offensive-Framework-in",
+        "title": "AWS WAFがAgentic Offensive Frameworkのインフラを検出可能に",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/AWS-WAF-now-detects-Agentic-Offensive-Framework-in",
+        "summary": "AWS WAFがAgentic Offensive Frameworkのインフラを検出可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-WAF-now-detects-Agentic-Offensive-Framework-in/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-AWS-announces-Payment-Threshold-to-help-customers",
+        "title": "AWSがPayment Thresholdを発表、予期しない請求の事前把握が可能に",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/AWS-announces-Payment-Threshold-to-help-customers",
+        "summary": "AWSがPayment Thresholdを発表、予期しない請求の事前把握が可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/AWS-announces-Payment-Threshold-to-help-customers/thumbnail.png"
+      },
+      {
         "id": "2026-12-17-Amazon-Aurora-DSQL-now-supports-savepoints",
         "title": "Amazon Aurora DSQL がセーブポイントをサポート",
         "date": "2026-12-17",
@@ -11373,6 +11483,50 @@
         "path": "2026/12/17/Amazon-Aurora-DSQL-now-supports-savepoints",
         "summary": "Amazon Aurora DSQL がセーブポイントをサポート",
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-Aurora-DSQL-now-supports-savepoints/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Amazon-CloudWatch-Logs-subscription-filters-now-su",
+        "title": "Amazon CloudWatch LogsのサブスクリプションフィルターがOTLP配信に対応",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Amazon-CloudWatch-Logs-subscription-filters-now-su",
+        "summary": "Amazon CloudWatch LogsのサブスクリプションフィルターがOTLP配信に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-CloudWatch-Logs-subscription-filters-now-su/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Amazon-SES-introduces-a-health-page-in-Virtual-Del",
+        "title": "Amazon SES が Virtual Deliverability Manager にヘルスページを追加",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Amazon-SES-introduces-a-health-page-in-Virtual-Del",
+        "summary": "Amazon SES が Virtual Deliverability Manager にヘルスページを追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-SES-introduces-a-health-page-in-Virtual-Del/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Amazon-SES-now-helps-identify-auto-replies-in-even",
+        "title": "Amazon SESがイベント通知で自動返信を識別するAutoReplyを追加",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Amazon-SES-now-helps-identify-auto-replies-in-even",
+        "summary": "Amazon SESがイベント通知で自動返信を識別するAutoReplyを追加",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Amazon-SES-now-helps-identify-auto-replies-in-even/thumbnail.png"
+      },
+      {
+        "id": "2026-12-17-Announcing-database-cluster-groups-for-Amazon-Auro",
+        "title": "Amazon Aurora PostgreSQLでデータベースクラスターグループがプレビュー提供開始",
+        "date": "2026-12-17",
+        "year": 2026,
+        "month": 12,
+        "day": 17,
+        "path": "2026/12/17/Announcing-database-cluster-groups-for-Amazon-Auro",
+        "summary": "Amazon Aurora PostgreSQLでデータベースクラスターグループがプレビュー提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/17/Announcing-database-cluster-groups-for-Amazon-Auro/thumbnail.png"
       },
       {
         "id": "2026-12-16-AWS-IAM-Identity-Center-now-supports-multiple-exte",
@@ -12288,7 +12442,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
       }
     ],
-    "totalPages": 9
+    "totalPages": 10
   },
   "metadata:2026/11": {
     "year": 2026,
