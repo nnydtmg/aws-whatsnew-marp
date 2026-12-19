@@ -2,6 +2,39 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-19-Amazon-Aurora-DSQL-now-supports-PostgreSQL-trigger",
+        "title": "Amazon Aurora DSQL が PostgreSQL トリガーをサポート",
+        "date": "2026-12-19",
+        "year": 2026,
+        "month": 12,
+        "day": 19,
+        "path": "2026/12/19/Amazon-Aurora-DSQL-now-supports-PostgreSQL-trigger",
+        "summary": "Amazon Aurora DSQL が PostgreSQL トリガーをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/19/Amazon-Aurora-DSQL-now-supports-PostgreSQL-trigger/thumbnail.png"
+      },
+      {
+        "id": "2026-12-19-Amazon-Aurora-DSQL-now-supports-three-active-multi",
+        "title": "Amazon Aurora DSQLが3アクティブのマルチリージョンクラスターピアリングをサポート",
+        "date": "2026-12-19",
+        "year": 2026,
+        "month": 12,
+        "day": 19,
+        "path": "2026/12/19/Amazon-Aurora-DSQL-now-supports-three-active-multi",
+        "summary": "Amazon Aurora DSQLが3アクティブのマルチリージョンクラスターピアリングをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/19/Amazon-Aurora-DSQL-now-supports-three-active-multi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-19-Amazon-VPC-IPAM-policies-now-support-Network-Load",
+        "title": "Amazon VPC IPAMポリシーがNLBのパブリックIPv4アドレス管理に対応",
+        "date": "2026-12-19",
+        "year": 2026,
+        "month": 12,
+        "day": 19,
+        "path": "2026/12/19/Amazon-VPC-IPAM-policies-now-support-Network-Load",
+        "summary": "Amazon VPC IPAMポリシーがNLBのパブリックIPv4アドレス管理に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/19/Amazon-VPC-IPAM-policies-now-support-Network-Load/thumbnail.png"
+      },
+      {
         "id": "2026-12-18-AWS-CloudFormation-introduces-stack-alias-to-simpl",
         "title": "AWS CloudFormationがスタックエイリアスを導入しスタック名の変更を簡素化",
         "date": "2026-12-18",
@@ -11475,8 +11508,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-18T23:59:33.975Z",
-    "totalCount": 1043
+    "updatedAt": "2026-12-19T03:54:08.307Z",
+    "totalCount": 1046
   },
   "metadata:months": [
     "2026/12",
@@ -11495,6 +11528,39 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-19-Amazon-Aurora-DSQL-now-supports-PostgreSQL-trigger",
+        "title": "Amazon Aurora DSQL が PostgreSQL トリガーをサポート",
+        "date": "2026-12-19",
+        "year": 2026,
+        "month": 12,
+        "day": 19,
+        "path": "2026/12/19/Amazon-Aurora-DSQL-now-supports-PostgreSQL-trigger",
+        "summary": "Amazon Aurora DSQL が PostgreSQL トリガーをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/19/Amazon-Aurora-DSQL-now-supports-PostgreSQL-trigger/thumbnail.png"
+      },
+      {
+        "id": "2026-12-19-Amazon-Aurora-DSQL-now-supports-three-active-multi",
+        "title": "Amazon Aurora DSQLが3アクティブのマルチリージョンクラスターピアリングをサポート",
+        "date": "2026-12-19",
+        "year": 2026,
+        "month": 12,
+        "day": 19,
+        "path": "2026/12/19/Amazon-Aurora-DSQL-now-supports-three-active-multi",
+        "summary": "Amazon Aurora DSQLが3アクティブのマルチリージョンクラスターピアリングをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/19/Amazon-Aurora-DSQL-now-supports-three-active-multi/thumbnail.png"
+      },
+      {
+        "id": "2026-12-19-Amazon-VPC-IPAM-policies-now-support-Network-Load",
+        "title": "Amazon VPC IPAMポリシーがNLBのパブリックIPv4アドレス管理に対応",
+        "date": "2026-12-19",
+        "year": 2026,
+        "month": 12,
+        "day": 19,
+        "path": "2026/12/19/Amazon-VPC-IPAM-policies-now-support-Network-Load",
+        "summary": "Amazon VPC IPAMポリシーがNLBのパブリックIPv4アドレス管理に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/19/Amazon-VPC-IPAM-policies-now-support-Network-Load/thumbnail.png"
+      },
       {
         "id": "2026-12-18-AWS-CloudFormation-introduces-stack-alias-to-simpl",
         "title": "AWS CloudFormationがスタックエイリアスを導入しスタック名の変更を簡素化",
@@ -12574,7 +12640,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
       }
     ],
-    "totalPages": 10
+    "totalPages": 11
   },
   "metadata:2026/11": {
     "year": 2026,
