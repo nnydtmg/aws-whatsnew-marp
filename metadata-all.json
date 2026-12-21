@@ -2,6 +2,61 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-21-AWS-IAM-Identity-Center-now-supports-disabling-and",
+        "title": "IAM Identity CenterがIdentity Store APIでユーザーの無効化・有効化をサポート",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/AWS-IAM-Identity-Center-now-supports-disabling-and",
+        "summary": "IAM Identity CenterがIdentity Store APIでユーザーの無効化・有効化をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/AWS-IAM-Identity-Center-now-supports-disabling-and/thumbnail.png"
+      },
+      {
+        "id": "2026-12-21-AWS-Storage-Gateway-now-supports-LDAPS-for-Active",
+        "title": "Amazon S3 File GatewayがActive Directory向けにLDAPSをサポート",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/AWS-Storage-Gateway-now-supports-LDAPS-for-Active",
+        "summary": "Amazon S3 File GatewayがActive Directory向けにLDAPSをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/AWS-Storage-Gateway-now-supports-LDAPS-for-Active/thumbnail.png"
+      },
+      {
+        "id": "2026-12-21-Amazon-SQS-now-supports-up-to-100-message-attribut",
+        "title": "Amazon SQSがメッセージ属性の上限を100個へ引き上げ",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/Amazon-SQS-now-supports-up-to-100-message-attribut",
+        "summary": "Amazon SQSがメッセージ属性の上限を100個へ引き上げ",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/Amazon-SQS-now-supports-up-to-100-message-attribut/thumbnail.png"
+      },
+      {
+        "id": "2026-12-21-Claude-Sonnet-56-and-Claude-Opus-56-are-now-availa",
+        "title": "Claude Sonnet 5.6とClaude Opus 5.6がAWSで利用可能に",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/Claude-Sonnet-56-and-Claude-Opus-56-are-now-availa",
+        "summary": "Claude Sonnet 5.6とClaude Opus 5.6がAWSで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/Claude-Sonnet-56-and-Claude-Opus-56-are-now-availa/thumbnail.png"
+      },
+      {
+        "id": "2026-12-21-OpenAI-Voyager-program-is-now-available-to-AWS-cus",
+        "title": "OpenAI VoyagerプログラムがAmazon Bedrockでゲート付きプレビュー利用可能に",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/OpenAI-Voyager-program-is-now-available-to-AWS-cus",
+        "summary": "OpenAI VoyagerプログラムがAmazon Bedrockでゲート付きプレビュー利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/OpenAI-Voyager-program-is-now-available-to-AWS-cus/thumbnail.png"
+      },
+      {
         "id": "2026-12-19-Amazon-Aurora-DSQL-now-supports-PostgreSQL-trigger",
         "title": "Amazon Aurora DSQL が PostgreSQL トリガーをサポート",
         "date": "2026-12-19",
@@ -11508,8 +11563,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-21T16:26:05.479Z",
-    "totalCount": 1046
+    "updatedAt": "2026-12-21T23:21:31.740Z",
+    "totalCount": 1051
   },
   "metadata:months": [
     "2026/12",
@@ -11528,6 +11583,61 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-21-AWS-IAM-Identity-Center-now-supports-disabling-and",
+        "title": "IAM Identity CenterがIdentity Store APIでユーザーの無効化・有効化をサポート",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/AWS-IAM-Identity-Center-now-supports-disabling-and",
+        "summary": "IAM Identity CenterがIdentity Store APIでユーザーの無効化・有効化をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/AWS-IAM-Identity-Center-now-supports-disabling-and/thumbnail.png"
+      },
+      {
+        "id": "2026-12-21-AWS-Storage-Gateway-now-supports-LDAPS-for-Active",
+        "title": "Amazon S3 File GatewayがActive Directory向けにLDAPSをサポート",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/AWS-Storage-Gateway-now-supports-LDAPS-for-Active",
+        "summary": "Amazon S3 File GatewayがActive Directory向けにLDAPSをサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/AWS-Storage-Gateway-now-supports-LDAPS-for-Active/thumbnail.png"
+      },
+      {
+        "id": "2026-12-21-Amazon-SQS-now-supports-up-to-100-message-attribut",
+        "title": "Amazon SQSがメッセージ属性の上限を100個へ引き上げ",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/Amazon-SQS-now-supports-up-to-100-message-attribut",
+        "summary": "Amazon SQSがメッセージ属性の上限を100個へ引き上げ",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/Amazon-SQS-now-supports-up-to-100-message-attribut/thumbnail.png"
+      },
+      {
+        "id": "2026-12-21-Claude-Sonnet-56-and-Claude-Opus-56-are-now-availa",
+        "title": "Claude Sonnet 5.6とClaude Opus 5.6がAWSで利用可能に",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/Claude-Sonnet-56-and-Claude-Opus-56-are-now-availa",
+        "summary": "Claude Sonnet 5.6とClaude Opus 5.6がAWSで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/Claude-Sonnet-56-and-Claude-Opus-56-are-now-availa/thumbnail.png"
+      },
+      {
+        "id": "2026-12-21-OpenAI-Voyager-program-is-now-available-to-AWS-cus",
+        "title": "OpenAI VoyagerプログラムがAmazon Bedrockでゲート付きプレビュー利用可能に",
+        "date": "2026-12-21",
+        "year": 2026,
+        "month": 12,
+        "day": 21,
+        "path": "2026/12/21/OpenAI-Voyager-program-is-now-available-to-AWS-cus",
+        "summary": "OpenAI VoyagerプログラムがAmazon Bedrockでゲート付きプレビュー利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/21/OpenAI-Voyager-program-is-now-available-to-AWS-cus/thumbnail.png"
+      },
       {
         "id": "2026-12-19-Amazon-Aurora-DSQL-now-supports-PostgreSQL-trigger",
         "title": "Amazon Aurora DSQL が PostgreSQL トリガーをサポート",

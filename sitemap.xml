@@ -6,6 +6,36 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-21-AWS-IAM-Identity-Center-now-supports-disabling-and</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-21-AWS-Storage-Gateway-now-supports-LDAPS-for-Active</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-21-Amazon-SQS-now-supports-up-to-100-message-attribut</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-21-Claude-Sonnet-56-and-Claude-Opus-56-are-now-availa</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-21-OpenAI-Voyager-program-is-now-available-to-AWS-cus</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://whatsnew-marp.nnydtmg.com/article/2026-12-19-Amazon-Aurora-DSQL-now-supports-PostgreSQL-trigger</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>never</changefreq>
