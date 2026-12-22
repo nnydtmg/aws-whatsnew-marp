@@ -2,6 +2,39 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-22-Amazon-Connect-Customer-Profiles-now-supports-Amaz",
+        "title": "Amazon Connect Customer Profiles が Global Resiliency をサポート",
+        "date": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "path": "2026/12/22/Amazon-Connect-Customer-Profiles-now-supports-Amaz",
+        "summary": "Amazon Connect Customer Profiles が Global Resiliency をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/22/Amazon-Connect-Customer-Profiles-now-supports-Amaz/thumbnail.png"
+      },
+      {
+        "id": "2026-12-22-Amazon-VPC-now-supports-custom-rule-limits-for-ind",
+        "title": "Amazon VPCが個別セキュリティグループのカスタムルール制限をサポート",
+        "date": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "path": "2026/12/22/Amazon-VPC-now-supports-custom-rule-limits-for-ind",
+        "summary": "Amazon VPCが個別セキュリティグループのカスタムルール制限をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/22/Amazon-VPC-now-supports-custom-rule-limits-for-ind/thumbnail.png"
+      },
+      {
+        "id": "2026-12-22-Daybreak-Red-GPT-62-Cyber-from-OpenAI-is-now-avail",
+        "title": "OpenAIのDaybreak Red: GPT-6.2 CyberがAmazon Bedrockで利用可能に",
+        "date": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "path": "2026/12/22/Daybreak-Red-GPT-62-Cyber-from-OpenAI-is-now-avail",
+        "summary": "OpenAIのDaybreak Red: GPT\\ 6.2 CyberがAmazon Bedrockで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/22/Daybreak-Red-GPT-62-Cyber-from-OpenAI-is-now-avail/thumbnail.png"
+      },
+      {
         "id": "2026-12-21-AWS-IAM-Identity-Center-now-supports-disabling-and",
         "title": "IAM Identity CenterがIdentity Store APIでユーザーの無効化・有効化をサポート",
         "date": "2026-12-21",
@@ -11563,8 +11596,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-22T04:44:53.117Z",
-    "totalCount": 1051
+    "updatedAt": "2026-12-22T12:17:44.395Z",
+    "totalCount": 1054
   },
   "metadata:months": [
     "2026/12",
@@ -11583,6 +11616,39 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-22-Amazon-Connect-Customer-Profiles-now-supports-Amaz",
+        "title": "Amazon Connect Customer Profiles が Global Resiliency をサポート",
+        "date": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "path": "2026/12/22/Amazon-Connect-Customer-Profiles-now-supports-Amaz",
+        "summary": "Amazon Connect Customer Profiles が Global Resiliency をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/22/Amazon-Connect-Customer-Profiles-now-supports-Amaz/thumbnail.png"
+      },
+      {
+        "id": "2026-12-22-Amazon-VPC-now-supports-custom-rule-limits-for-ind",
+        "title": "Amazon VPCが個別セキュリティグループのカスタムルール制限をサポート",
+        "date": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "path": "2026/12/22/Amazon-VPC-now-supports-custom-rule-limits-for-ind",
+        "summary": "Amazon VPCが個別セキュリティグループのカスタムルール制限をサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/22/Amazon-VPC-now-supports-custom-rule-limits-for-ind/thumbnail.png"
+      },
+      {
+        "id": "2026-12-22-Daybreak-Red-GPT-62-Cyber-from-OpenAI-is-now-avail",
+        "title": "OpenAIのDaybreak Red: GPT-6.2 CyberがAmazon Bedrockで利用可能に",
+        "date": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "path": "2026/12/22/Daybreak-Red-GPT-62-Cyber-from-OpenAI-is-now-avail",
+        "summary": "OpenAIのDaybreak Red: GPT\\ 6.2 CyberがAmazon Bedrockで利用可能に",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/22/Daybreak-Red-GPT-62-Cyber-from-OpenAI-is-now-avail/thumbnail.png"
+      },
       {
         "id": "2026-12-21-AWS-IAM-Identity-Center-now-supports-disabling-and",
         "title": "IAM Identity CenterがIdentity Store APIでユーザーの無効化・有効化をサポート",
