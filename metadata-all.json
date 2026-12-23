@@ -2,6 +2,17 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-22-AWS-Organizations-now-protects-primary-email-with",
+        "title": "AWS Organizationsがプライマリメール変更をマルチパーティ承認で保護",
+        "date": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "path": "2026/12/22/AWS-Organizations-now-protects-primary-email-with",
+        "summary": "AWS Organizationsがプライマリメール変更をマルチパーティ承認で保護",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/22/AWS-Organizations-now-protects-primary-email-with/thumbnail.png"
+      },
+      {
         "id": "2026-12-22-Amazon-Connect-Customer-Profiles-now-supports-Amaz",
         "title": "Amazon Connect Customer Profiles が Global Resiliency をサポート",
         "date": "2026-12-22",
@@ -11596,8 +11607,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-22T19:44:39.355Z",
-    "totalCount": 1054
+    "updatedAt": "2026-12-23T00:01:51.863Z",
+    "totalCount": 1055
   },
   "metadata:months": [
     "2026/12",
@@ -11616,6 +11627,17 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-22-AWS-Organizations-now-protects-primary-email-with",
+        "title": "AWS Organizationsがプライマリメール変更をマルチパーティ承認で保護",
+        "date": "2026-12-22",
+        "year": 2026,
+        "month": 12,
+        "day": 22,
+        "path": "2026/12/22/AWS-Organizations-now-protects-primary-email-with",
+        "summary": "AWS Organizationsがプライマリメール変更をマルチパーティ承認で保護",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/22/AWS-Organizations-now-protects-primary-email-with/thumbnail.png"
+      },
       {
         "id": "2026-12-22-Amazon-Connect-Customer-Profiles-now-supports-Amaz",
         "title": "Amazon Connect Customer Profiles が Global Resiliency をサポート",
