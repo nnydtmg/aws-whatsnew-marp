@@ -2,6 +2,17 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-23-Amazon-Cognito-now-supports-shared-managed-login-b",
+        "title": "Amazon Cognitoがマネージドログインのブランディング共有に対応",
+        "date": "2026-12-23",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "path": "2026/12/23/Amazon-Cognito-now-supports-shared-managed-login-b",
+        "summary": "Amazon Cognitoがマネージドログインのブランディング共有に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/23/Amazon-Cognito-now-supports-shared-managed-login-b/thumbnail.png"
+      },
+      {
         "id": "2026-12-22-AWS-Organizations-now-protects-primary-email-with",
         "title": "AWS Organizationsがプライマリメール変更をマルチパーティ承認で保護",
         "date": "2026-12-22",
@@ -11607,8 +11618,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-23T06:43:57.653Z",
-    "totalCount": 1055
+    "updatedAt": "2026-12-23T14:46:56.921Z",
+    "totalCount": 1056
   },
   "metadata:months": [
     "2026/12",
@@ -11627,6 +11638,17 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-23-Amazon-Cognito-now-supports-shared-managed-login-b",
+        "title": "Amazon Cognitoがマネージドログインのブランディング共有に対応",
+        "date": "2026-12-23",
+        "year": 2026,
+        "month": 12,
+        "day": 23,
+        "path": "2026/12/23/Amazon-Cognito-now-supports-shared-managed-login-b",
+        "summary": "Amazon Cognitoがマネージドログインのブランディング共有に対応",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/23/Amazon-Cognito-now-supports-shared-managed-login-b/thumbnail.png"
+      },
       {
         "id": "2026-12-22-AWS-Organizations-now-protects-primary-email-with",
         "title": "AWS Organizationsがプライマリメール変更をマルチパーティ承認で保護",
@@ -12838,7 +12860,7 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/01/Reintroducing-AWS-Amplify-for-web-apps-that-go-liv/thumbnail.png"
       }
     ],
-    "totalPages": 11
+    "totalPages": 12
   },
   "metadata:2026/11": {
     "year": 2026,
