@@ -2,6 +2,17 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-24-New-AWS-experience-now-places-builders-in-four-add",
+        "title": "新しいAWS体験が欧州・アジアの4リージョンでビルダー向けに提供開始",
+        "date": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "path": "2026/12/24/New-AWS-experience-now-places-builders-in-four-add",
+        "summary": "新しいAWS体験が欧州・アジアの4リージョンでビルダー向けに提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/24/New-AWS-experience-now-places-builders-in-four-add/thumbnail.png"
+      },
+      {
         "id": "2026-12-23-Amazon-Cognito-now-supports-shared-managed-login-b",
         "title": "Amazon Cognitoがマネージドログインのブランディング共有に対応",
         "date": "2026-12-23",
@@ -11618,8 +11629,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-23T20:17:46.092Z",
-    "totalCount": 1056
+    "updatedAt": "2026-12-24T01:00:31.489Z",
+    "totalCount": 1057
   },
   "metadata:months": [
     "2026/12",
@@ -11638,6 +11649,17 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-24-New-AWS-experience-now-places-builders-in-four-add",
+        "title": "新しいAWS体験が欧州・アジアの4リージョンでビルダー向けに提供開始",
+        "date": "2026-12-24",
+        "year": 2026,
+        "month": 12,
+        "day": 24,
+        "path": "2026/12/24/New-AWS-experience-now-places-builders-in-four-add",
+        "summary": "新しいAWS体験が欧州・アジアの4リージョンでビルダー向けに提供開始",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/24/New-AWS-experience-now-places-builders-in-four-add/thumbnail.png"
+      },
       {
         "id": "2026-12-23-Amazon-Cognito-now-supports-shared-managed-login-b",
         "title": "Amazon Cognitoがマネージドログインのブランディング共有に対応",
