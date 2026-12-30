@@ -2,6 +2,17 @@
   "metadata:index": {
     "articles": [
       {
+        "id": "2026-12-29-Amazon-RDS-BlueGreen-Deployments-now-support-chang",
+        "title": "Amazon RDS Blue/Green Deploymentsが暗号化変更を最小ダウンタイムでサポート",
+        "date": "2026-12-29",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "path": "2026/12/29/Amazon-RDS-BlueGreen-Deployments-now-support-chang",
+        "summary": "Amazon RDS Blue/Green Deploymentsが暗号化変更を最小ダウンタイムでサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/29/Amazon-RDS-BlueGreen-Deployments-now-support-chang/thumbnail.png"
+      },
+      {
         "id": "2026-12-24-AWS-Continuum-for-penetration-testing-now-includes",
         "title": "AWS Continuumのペネトレーションテストがポスト量子TLSチェックに対応",
         "date": "2026-12-24",
@@ -11640,8 +11651,8 @@
         "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/02/05/Claude-Opus-46-now-available-in-Amazon-Bedrock/thumbnail.png"
       }
     ],
-    "updatedAt": "2026-12-29T18:24:58.587Z",
-    "totalCount": 1058
+    "updatedAt": "2026-12-30T00:00:36.063Z",
+    "totalCount": 1059
   },
   "metadata:months": [
     "2026/12",
@@ -11660,6 +11671,17 @@
     "year": 2026,
     "month": 12,
     "articles": [
+      {
+        "id": "2026-12-29-Amazon-RDS-BlueGreen-Deployments-now-support-chang",
+        "title": "Amazon RDS Blue/Green Deploymentsが暗号化変更を最小ダウンタイムでサポート",
+        "date": "2026-12-29",
+        "year": 2026,
+        "month": 12,
+        "day": 29,
+        "path": "2026/12/29/Amazon-RDS-BlueGreen-Deployments-now-support-chang",
+        "summary": "Amazon RDS Blue/Green Deploymentsが暗号化変更を最小ダウンタイムでサポート",
+        "thumbnailUrl": "https://marp-thumbnails.nnydtmg.com/2026/12/29/Amazon-RDS-BlueGreen-Deployments-now-support-chang/thumbnail.png"
+      },
       {
         "id": "2026-12-24-AWS-Continuum-for-penetration-testing-now-includes",
         "title": "AWS Continuumのペネトレーションテストがポスト量子TLSチェックに対応",
